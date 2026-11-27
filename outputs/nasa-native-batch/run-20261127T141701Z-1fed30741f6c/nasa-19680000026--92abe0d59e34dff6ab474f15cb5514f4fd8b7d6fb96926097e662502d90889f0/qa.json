@@ -1,0 +1,820 @@
+{
+  "schema_version": "1.0",
+  "file_id": "nasa-19680000026--92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0",
+  "source_name": "nasa-19680000026.pdf",
+  "source_path_at_run": "data/sources/nasa-19680000026.pdf",
+  "sha256": "92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0",
+  "source_bytes": 48941,
+  "status": "review",
+  "error": null,
+  "page_count": 1,
+  "selected_pages": [
+    1
+  ],
+  "selection_is_partial": false,
+  "unselected_pages": [],
+  "coordinate_system": "PDF page points; origin top-left, x right, y down; approximate OCR boxes",
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "native_raw_text": "February 1968 - Brief 68-10026\nS\nNASA TECH BRIEF\nNASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.\nPredicting Fatigue Life of Metal Bellows\nStructural fatigue due to cyclic stressing is the most Note:\ncommon mode of failure for metal bellows expansion\nTechnical details may be obtained from:\njoints used in ducting. Fatigue failures usually take\nTechnology Utilization Officer\nthe form of circumferential cracks in the roots or\nMarshall Space Flight Center\ncrowns of the convolutions. A method was required\nHuntsville, Alabama 35812\nfor predicting the fatigue life of bellows from design\nReference: B68-10026\nparameters.\nThe classical method of presenting fatigue data Patent status:\nin plots of alternating stress vs number of deflection\nNo patent action is contemplated by NASA.\n• cycles (commonly called S—N curves) has been applied\nSource: C. M. Daniels\nto bellows formed of various metals, including cor-\nof North American Aviation, Inc.\nrosion-resistant steel, nickel alloys, and aluminum\nunder contract to\nalloys. With these data, the expected life of a new\nMarshall Space Flight Center\nbellows design can be determined with reasonable\naccuracy before the bellows is fabricated and tested. (M FS- 14096)\nCategory 05\nThis document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the\nAeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use\nGovernment nor any person acting on behalf of the United States will be free from privately owned rights.",
+      "native_quality": {
+        "usable": true,
+        "alphanumeric_characters": 1513,
+        "geometric_words": 278,
+        "printable_ratio": 1.0,
+        "isolated_single_letter_ratio": 0.0331,
+        "decision": "usable native layer"
+      },
+      "image_count": 1,
+      "image_bboxes": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            564.0,
+            754.0
+          ]
+        }
+      ],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 0,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "visual_content_not_reproduced",
+        "image_text_not_separately_ocrd",
+        "native_layer_may_be_preexisting_ocr",
+        "multi_column_order_is_heuristic",
+        "line_end_hyphens_not_resolved",
+        "possible_notes_are_not_native_footnotes"
+      ],
+      "native_error": null,
+      "ocr": null,
+      "status": "review",
+      "route": "native",
+      "raw_text": "February 1968 - Brief 68-10026\nS\nNASA TECH BRIEF\nNASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.\nPredicting Fatigue Life of Metal Bellows\nStructural fatigue due to cyclic stressing is the most Note:\ncommon mode of failure for metal bellows expansion\nTechnical details may be obtained from:\njoints used in ducting. Fatigue failures usually take\nTechnology Utilization Officer\nthe form of circumferential cracks in the roots or\nMarshall Space Flight Center\ncrowns of the convolutions. A method was required\nHuntsville, Alabama 35812\nfor predicting the fatigue life of bellows from design\nReference: B68-10026\nparameters.\nThe classical method of presenting fatigue data Patent status:\nin plots of alternating stress vs number of deflection\nNo patent action is contemplated by NASA.\n• cycles (commonly called S—N curves) has been applied\nSource: C. M. Daniels\nto bellows formed of various metals, including cor-\nof North American Aviation, Inc.\nrosion-resistant steel, nickel alloys, and aluminum\nunder contract to\nalloys. With these data, the expected life of a new\nMarshall Space Flight Center\nbellows design can be determined with reasonable\naccuracy before the bellows is fabricated and tested. (M FS- 14096)\nCategory 05\nThis document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the\nAeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use\nGovernment nor any person acting on behalf of the United States will be free from privately owned rights.",
+      "width_pt": 564.0,
+      "height_pt": 754.0,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            42.25,
+            32.47,
+            101.44,
+            42.47
+          ],
+          "raw_text": "February 1968",
+          "clean_text": "February 1968",
+          "lines": [
+            {
+              "text": "February 1968",
+              "bbox": [
+                42.25,
+                32.47,
+                101.44,
+                42.47
+              ]
+            }
+          ],
+          "id": "b0001",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            180.7,
+            33.27,
+            181.87,
+            43.27
+          ],
+          "raw_text": "-",
+          "clean_text": "-",
+          "lines": [
+            {
+              "text": "-",
+              "bbox": [
+                180.7,
+                33.27,
+                181.87,
+                43.27
+              ]
+            }
+          ],
+          "id": "b0002",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            4.3,
+            57.7,
+            23.72,
+            85.7
+          ],
+          "raw_text": "S",
+          "clean_text": "S",
+          "lines": [
+            {
+              "text": "S",
+              "bbox": [
+                4.3,
+                57.7,
+                23.72,
+                85.7
+              ]
+            }
+          ],
+          "id": "b0003",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            472.8,
+            34.17,
+            529.88,
+            44.17
+          ],
+          "raw_text": "Brief 68-10026",
+          "clean_text": "Brief 68-10026",
+          "lines": [
+            {
+              "text": "Brief 68-10026",
+              "bbox": [
+                472.8,
+                34.17,
+                529.88,
+                44.17
+              ]
+            }
+          ],
+          "id": "b0004",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            177.35,
+            71.4,
+            404.4,
+            99.4
+          ],
+          "raw_text": "NASA TECH BRIEF",
+          "clean_text": "NASA TECH BRIEF",
+          "lines": [
+            {
+              "text": "NASA TECH BRIEF",
+              "bbox": [
+                177.35,
+                71.4,
+                404.4,
+                99.4
+              ]
+            }
+          ],
+          "id": "b0005",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            73.7,
+            144.82,
+            501.66,
+            178.32
+          ],
+          "raw_text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+          "clean_text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program, to encourage their commercial application. Copies are available to the public at 15 cents each from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+          "lines": [
+            {
+              "text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,",
+              "bbox": [
+                73.9,
+                144.82,
+                501.66,
+                154.82
+              ]
+            },
+            {
+              "text": "to encourage their commercial application. Copies are available to the public at 15 cents each",
+              "bbox": [
+                73.7,
+                156.57,
+                499.52,
+                166.57
+              ]
+            },
+            {
+              "text": "from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+              "bbox": [
+                73.9,
+                168.32,
+                499.66,
+                178.32
+              ]
+            }
+          ],
+          "id": "b0006",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            162.5,
+            231.8,
+            408.49,
+            245.8
+          ],
+          "raw_text": "Predicting Fatigue Life of Metal Bellows",
+          "clean_text": "Predicting Fatigue Life of Metal Bellows",
+          "lines": [
+            {
+              "text": "Predicting Fatigue Life of Metal Bellows",
+              "bbox": [
+                162.5,
+                231.8,
+                408.49,
+                245.8
+              ]
+            }
+          ],
+          "id": "b0007",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            44.15,
+            254.02,
+            272.81,
+            359.07
+          ],
+          "raw_text": "Structural fatigue due to cyclic stressing is the most\ncommon mode of failure for metal bellows expansion\njoints used in ducting. Fatigue failures usually take\nthe form of circumferential cracks in the roots or\ncrowns of the convolutions. A method was required\nfor predicting the fatigue life of bellows from design\nparameters.\nThe classical method of presenting fatigue data\nin plots of alternating stress vs number of deflection",
+          "clean_text": "Structural fatigue due to cyclic stressing is the most common mode of failure for metal bellows expansion joints used in ducting. Fatigue failures usually take the form of circumferential cracks in the roots or crowns of the convolutions. A method was required for predicting the fatigue life of bellows from design parameters. The classical method of presenting fatigue data in plots of alternating stress vs number of deflection",
+          "lines": [
+            {
+              "text": "Structural fatigue due to cyclic stressing is the most",
+              "bbox": [
+                55.2,
+                254.02,
+                272.18,
+                264.02
+              ]
+            },
+            {
+              "text": "common mode of failure for metal bellows expansion",
+              "bbox": [
+                44.9,
+                265.77,
+                272.47,
+                275.77
+              ]
+            },
+            {
+              "text": "joints used in ducting. Fatigue failures usually take",
+              "bbox": [
+                44.15,
+                277.77,
+                272.5,
+                287.77
+              ]
+            },
+            {
+              "text": "the form of circumferential cracks in the roots or",
+              "bbox": [
+                45.1,
+                289.77,
+                271.24,
+                299.77
+              ]
+            },
+            {
+              "text": "crowns of the convolutions. A method was required",
+              "bbox": [
+                44.9,
+                301.52,
+                272.81,
+                311.52
+              ]
+            },
+            {
+              "text": "for predicting the fatigue life of bellows from design",
+              "bbox": [
+                45.35,
+                313.27,
+                272.71,
+                323.27
+              ]
+            },
+            {
+              "text": "parameters.",
+              "bbox": [
+                44.9,
+                325.52,
+                90.81,
+                335.52
+              ]
+            },
+            {
+              "text": "The classical method of presenting fatigue data",
+              "bbox": [
+                54.95,
+                337.07,
+                272.13,
+                347.07
+              ]
+            },
+            {
+              "text": "in plots of alternating stress vs number of deflection",
+              "bbox": [
+                45.1,
+                349.07,
+                272.16,
+                359.07
+              ]
+            }
+          ],
+          "id": "b0008",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "list",
+          "bbox": [
+            5.75,
+            360.82,
+            270.62,
+            370.82
+          ],
+          "raw_text": "• cycles (commonly called S—N curves) has been applied",
+          "clean_text": "• cycles (commonly called S—N curves) has been applied",
+          "lines": [
+            {
+              "text": "• cycles (commonly called S—N curves) has been applied",
+              "bbox": [
+                5.75,
+                360.82,
+                270.62,
+                370.82
+              ]
+            }
+          ],
+          "id": "b0009",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            44.9,
+            372.82,
+            275.09,
+            430.32
+          ],
+          "raw_text": "to bellows formed of various metals, including cor-\nrosion-resistant steel, nickel alloys, and aluminum\nalloys. With these data, the expected life of a new\nbellows design can be determined with reasonable\naccuracy before the bellows is fabricated and tested.",
+          "clean_text": "to bellows formed of various metals, including cor-\nrosion-resistant steel, nickel alloys, and aluminum alloys. With these data, the expected life of a new bellows design can be determined with reasonable accuracy before the bellows is fabricated and tested.",
+          "lines": [
+            {
+              "text": "to bellows formed of various metals, including cor-",
+              "bbox": [
+                44.9,
+                372.82,
+                275.09,
+                382.82
+              ]
+            },
+            {
+              "text": "rosion-resistant steel, nickel alloys, and aluminum",
+              "bbox": [
+                45.1,
+                384.57,
+                272.03,
+                394.57
+              ]
+            },
+            {
+              "text": "alloys. With these data, the expected life of a new",
+              "bbox": [
+                44.9,
+                396.57,
+                271.9,
+                406.57
+              ]
+            },
+            {
+              "text": "bellows design can be determined with reasonable",
+              "bbox": [
+                44.9,
+                408.32,
+                272.11,
+                418.32
+              ]
+            },
+            {
+              "text": "accuracy before the bellows is fabricated and tested.",
+              "bbox": [
+                44.9,
+                420.32,
+                274.6,
+                430.32
+              ]
+            }
+          ],
+          "id": "b0010",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "note",
+          "bbox": [
+            298.8,
+            253.24,
+            322.91,
+            264.24
+          ],
+          "raw_text": "Note:",
+          "clean_text": "Note:",
+          "lines": [
+            {
+              "text": "Note:",
+              "bbox": [
+                298.8,
+                253.24,
+                322.91,
+                264.24
+              ]
+            }
+          ],
+          "id": "b0011",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            307.9,
+            270.82,
+            472.49,
+            280.82
+          ],
+          "raw_text": "Technical details may be obtained from:",
+          "clean_text": "Technical details may be obtained from:",
+          "lines": [
+            {
+              "text": "Technical details may be obtained from:",
+              "bbox": [
+                307.9,
+                270.82,
+                472.49,
+                280.82
+              ]
+            }
+          ],
+          "id": "b0012",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            347.5,
+            282.57,
+            474.41,
+            328.07
+          ],
+          "raw_text": "Technology Utilization Officer\nMarshall Space Flight Center\nHuntsville, Alabama 35812\nReference: B68-10026",
+          "clean_text": "Technology Utilization Officer Marshall Space Flight Center Huntsville, Alabama 35812 Reference: B68-10026",
+          "lines": [
+            {
+              "text": "Technology Utilization Officer",
+              "bbox": [
+                347.5,
+                282.57,
+                474.41,
+                292.57
+              ]
+            },
+            {
+              "text": "Marshall Space Flight Center",
+              "bbox": [
+                348.0,
+                294.32,
+                467.84,
+                304.32
+              ]
+            },
+            {
+              "text": "Huntsville, Alabama 35812",
+              "bbox": [
+                348.0,
+                306.32,
+                458.27,
+                316.32
+              ]
+            },
+            {
+              "text": "Reference: B68-10026",
+              "bbox": [
+                348.0,
+                318.07,
+                437.9,
+                328.07
+              ]
+            }
+          ],
+          "id": "b0013",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            298.1,
+            339.14,
+            363.2,
+            350.14
+          ],
+          "raw_text": "Patent status:",
+          "clean_text": "Patent status:",
+          "lines": [
+            {
+              "text": "Patent status:",
+              "bbox": [
+                298.1,
+                339.14,
+                363.2,
+                350.14
+              ]
+            }
+          ],
+          "id": "b0014",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            306.7,
+            355.52,
+            490.12,
+            365.52
+          ],
+          "raw_text": "No patent action is contemplated by NASA.",
+          "clean_text": "No patent action is contemplated by NASA.",
+          "lines": [
+            {
+              "text": "No patent action is contemplated by NASA.",
+              "bbox": [
+                306.7,
+                355.52,
+                490.12,
+                365.52
+              ]
+            }
+          ],
+          "id": "b0015",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            385.2,
+            367.27,
+            524.33,
+            389.07
+          ],
+          "raw_text": "Source: C. M. Daniels\nof North American Aviation, Inc.",
+          "clean_text": "Source: C. M. Daniels of North American Aviation, Inc.",
+          "lines": [
+            {
+              "text": "Source: C. M. Daniels",
+              "bbox": [
+                432.5,
+                367.27,
+                524.33,
+                377.27
+              ]
+            },
+            {
+              "text": "of North American Aviation, Inc.",
+              "bbox": [
+                385.2,
+                379.07,
+                523.08,
+                389.07
+              ]
+            }
+          ],
+          "id": "b0016",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            404.15,
+            391.02,
+            523.99,
+            413.02
+          ],
+          "raw_text": "under contract to\nMarshall Space Flight Center",
+          "clean_text": "under contract to Marshall Space Flight Center",
+          "lines": [
+            {
+              "text": "under contract to",
+              "bbox": [
+                455.3,
+                391.02,
+                523.74,
+                401.02
+              ]
+            },
+            {
+              "text": "Marshall Space Flight Center",
+              "bbox": [
+                404.15,
+                403.02,
+                523.99,
+                413.02
+              ]
+            }
+          ],
+          "id": "b0017",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            474.0,
+            420.57,
+            526.8,
+            430.57
+          ],
+          "raw_text": "(M FS- 14096)",
+          "clean_text": "(M FS- 14096)",
+          "lines": [
+            {
+              "text": "(M FS- 14096)",
+              "bbox": [
+                474.0,
+                420.57,
+                526.8,
+                430.57
+              ]
+            }
+          ],
+          "id": "b0018",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            53.75,
+            699.75,
+            286.37,
+            716.9
+          ],
+          "raw_text": "This document was prepared under the sponsorship of the National\nAeronautics and Space Administration. Neither the United States",
+          "clean_text": "This document was prepared under the sponsorship of the National Aeronautics and Space Administration. Neither the United States",
+          "lines": [
+            {
+              "text": "This document was prepared under the sponsorship of the National",
+              "bbox": [
+                53.75,
+                699.75,
+                285.31,
+                708.75
+              ]
+            },
+            {
+              "text": "Aeronautics and Space Administration. Neither the United States",
+              "bbox": [
+                54.25,
+                707.9,
+                286.37,
+                716.9
+              ]
+            }
+          ],
+          "id": "b0019",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            54.25,
+            715.8,
+            286.36,
+            724.8
+          ],
+          "raw_text": "Government nor any person acting on behalf of the United States",
+          "clean_text": "Government nor any person acting on behalf of the United States",
+          "lines": [
+            {
+              "text": "Government nor any person acting on behalf of the United States",
+              "bbox": [
+                54.25,
+                715.8,
+                286.36,
+                724.8
+              ]
+            }
+          ],
+          "id": "b0020",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            479.5,
+            658.17,
+            526.69,
+            668.17
+          ],
+          "raw_text": "Category 05",
+          "clean_text": "Category 05",
+          "lines": [
+            {
+              "text": "Category 05",
+              "bbox": [
+                479.5,
+                658.17,
+                526.69,
+                668.17
+              ]
+            }
+          ],
+          "id": "b0021",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            310.3,
+            699.25,
+            539.3,
+            708.25
+          ],
+          "raw_text": "Government assumes any liability resulting from the use of the",
+          "clean_text": "Government assumes any liability resulting from the use of the",
+          "lines": [
+            {
+              "text": "Government assumes any liability resulting from the use of the",
+              "bbox": [
+                310.3,
+                699.25,
+                539.3,
+                708.25
+              ]
+            }
+          ],
+          "id": "b0022",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            310.3,
+            707.2,
+            539.19,
+            724.35
+          ],
+          "raw_text": "information contained in this document, or warrants that such use\nwill be free from privately owned rights.",
+          "clean_text": "information contained in this document, or warrants that such use will be free from privately owned rights.",
+          "lines": [
+            {
+              "text": "information contained in this document, or warrants that such use",
+              "bbox": [
+                310.3,
+                707.2,
+                539.19,
+                716.2
+              ]
+            },
+            {
+              "text": "will be free from privately owned rights.",
+              "bbox": [
+                310.3,
+                715.35,
+                444.83,
+                724.35
+              ]
+            }
+          ],
+          "id": "b0023",
+          "source": "native_pdf_text"
+        }
+      ],
+      "layout": {
+        "columns": 2,
+        "column_boundary_x": 293.28,
+        "table_candidates": 0,
+        "line_end_hyphens": true
+      },
+      "error_code": null,
+      "error": null
+    }
+  ],
+  "worker_diagnostics": []
+}

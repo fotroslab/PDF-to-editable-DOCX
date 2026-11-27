@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run-20261127T141701Z-1fed30741f6c",
+  "created_utc": "2026-11-27T14:17:01.800341+00:00",
+  "environment": {
+    "app": "0.1.0",
+    "python": "3.13.18",
+    "packages": {
+      "pdfplumber": "0.11.11",
+      "pypdfium2": "5.15.2",
+      "pypdf": "6.6.2",
+      "python-docx": "1.2.0",
+      "Pillow": "13.0.0"
+    },
+    "tesseract": "tesseract 5.5.0",
+    "tesseract_path": "/usr/bin/tesseract"
+  },
+  "limits": {
+    "max_file_bytes": 52428800,
+    "max_pdf_pages": 100,
+    "max_inputs": 50,
+    "max_render_pixels": 20000000,
+    "dpi": 300,
+    "page_timeout_seconds": 60,
+    "batch_timeout_seconds": 600
+  },
+  "options": {
+    "ocr_mode": "auto"
+  },
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "files": [
+    {
+      "file_id": "nasa-19680000026--92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0",
+      "source_name": "nasa-19680000026.pdf",
+      "sha256": "92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0",
+      "status": "review",
+      "page_count": 1,
+      "selected_pages": [
+        1
+      ],
+      "selection_is_partial": false,
+      "error": null,
+      "directory": "nasa-19680000026--92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0"
+    },
+    {
+      "file_id": "nasa-19680000155--1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647",
+      "source_name": "nasa-19680000155.pdf",
+      "sha256": "1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647",
+      "status": "review",
+      "page_count": 2,
+      "selected_pages": [
+        1,
+        2
+      ],
+      "selection_is_partial": false,
+      "error": null,
+      "directory": "nasa-19680000155--1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647"
+    },
+    {
+      "file_id": "nasa-20010011194--9e00d9e2253d41a61188b4aaecdc76719d2131fc6c12fdabad52685486e9c9c9",
+      "source_name": "nasa-20010011194.pdf",
+      "sha256": "9e00d9e2253d41a61188b4aaecdc76719d2131fc6c12fdabad52685486e9c9c9",
+      "status": "review",
+      "page_count": 10,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "selection_is_partial": false,
+      "error": null,
+      "directory": "nasa-20010011194--9e00d9e2253d41a61188b4aaecdc76719d2131fc6c12fdabad52685486e9c9c9"
+    }
+  ],
+  "duplicates": [],
+  "completed": true,
+  "status": "review"
+}

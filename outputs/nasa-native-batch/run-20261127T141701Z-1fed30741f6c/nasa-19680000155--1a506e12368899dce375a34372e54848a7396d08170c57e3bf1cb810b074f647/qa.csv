@@ -1,0 +1,3 @@
+file_id,page,status,route,native_alnum,ocr_mean_confidence,blocks,tables,warnings,error_code,error
+nasa-19680000155--1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647,1,review,native,1514,,39,0,visual_content_not_reproduced | image_text_not_separately_ocrd | native_layer_may_be_preexisting_ocr | multi_column_order_is_heuristic | line_end_hyphens_not_resolved,,
+nasa-19680000155--1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647,2,review,native,779,,11,0,visual_content_not_reproduced | image_text_not_separately_ocrd | native_layer_may_be_preexisting_ocr | multi_column_order_is_heuristic | line_end_hyphens_not_resolved | possible_notes_are_not_native_footnotes,,

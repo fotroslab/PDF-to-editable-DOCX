@@ -1,0 +1,105 @@
+[SOURCE PAGE 1 | review | native]
+[p1:b0001] May 1968
+
+[p1:b0002] Brief 68-10155
+
+[p1:b0003] NASA TECH BRIEF
+
+[p1:b0004] NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program, to encourage their commercial application. Copies are available to the public at 15 cents each from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.
+
+[p1:b0005] Hydra I Data Display System
+
+[p1:b0006] Alphameric And Strobe Keyboards
+
+[p1:b0007] Function Switch
+
+[p1:b0008] Unit
+
+[p1:b0009] Monitor 1
+
+[p1:b0010] :21-1
+
+[p1:b0011] Display :Mn,,:to:r
+
+[p1:b0012] Output Interface
+
+[p1:b0013] SI
+
+[p1:b0014] Monitor 3
+
+[p1:b0015] I
+
+[p1:b0016] X V Plotter
+
+[p1:b0017] I
+
+[p1:b0018] I
+
+[p1:b0019] X V Plotter
+
+[p1:b0020] I
+
+[p1:b0021] I
+
+[p1:b0022] Paper Tape Output
+
+[p1:b0023] I
+
+[p1:b0024] I
+
+[p1:b0025] Magnetic Tape Output
+
+[p1:b0026] A system has been devised to generate charts, graphs, printed matter, etc. on slides or conventional negatives and positives, and combines these media with a capability of storage on magnetic tape for future updating to accommodate engineering changes or contract modifications to be readily added to basic data. The system has been named Hydra due to its self-generating feature reminiscent of the monster of Greek mythology.
+
+[p1:b0027] This document was prepared under the sponsorship of the National
+
+[p1:b0028] Aeronautics and Space Administration. Neither the United States Government nor any person acting on behalf of the United States
+
+[p1:b0029] Interface
+
+[p1:b0030] Interface
+
+[p1:b0031] Display System
+
+[p1:b0032] Unit
+
+[p1:b0033] __J
+
+[p1:b0034] Computer
+
+[p1:b0035] The system operator develops displays on a video monitor screen, using an alphameric keyboard and a set of cursor (strobe) controls as input devices. Once a display is developed, it may be stored on magnetic tape and recalled at will for updating, review, or printout. Printout may be by either a teleprinter or X—Y plotter. The system consists of four groups, input and con-
+trol equipment, computer, display output, and copy
+
+[p1:b0036] (continued overleaf)
+
+[p1:b0037] Government assumes any liability resulting from the use of the
+
+[p1:b0038] information contained in this document, or warrants that such use
+
+[p1:b0039] will be free from privately owned rights.
+
+[SOURCE PAGE 2 | review | native]
+[p2:b0001] output. Input and control equipment includes alpha-
+meric and strobe control units and function switch unit. Characters, numerals, and symbols may be entered on the display monitor in either a typewriter mode (for straight copy work) or in a random mode (as in labeling pictorial displays). The strobes are used to position characters in the random mode and to draw lines by means of coordinates supplied by the 3 monitors. All information is routed to the computer, which processes it and transfers it to the display sys-
+tem. Following display, the data is again routed to the computer where it is transferred to either paper tape or magnetic tape or both.
+
+[p2:b0002] [POSSIBLE NOTE] Note:
+
+[p2:b0003] Inquiries concerning this innovation may be di-
+rected to:
+
+[p2:b0004] Technology Utilization Officer Manned Spacecraft Center Houston, Texas 77058 Reference: B68-10155
+
+[p2:b0005] Patent status:
+
+[p2:b0006] No patent action is contemplated by NASA.
+
+[p2:b0007] Source: Robert L. Hodgkins and Don R. Osgood
+
+[p2:b0008] (M SC- l 1594)
+
+[p2:b0009] .,
+
+[p2:b0010] Brief 68-10155
+
+[p2:b0011] 0 Category 01

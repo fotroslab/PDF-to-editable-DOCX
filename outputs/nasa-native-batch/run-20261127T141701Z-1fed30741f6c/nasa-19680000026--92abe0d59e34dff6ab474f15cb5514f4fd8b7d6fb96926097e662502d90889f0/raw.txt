@@ -1,0 +1,37 @@
+[SOURCE PAGE 1 | review | native]
+February 1968 - Brief 68-10026
+S
+NASA TECH BRIEF
+NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,
+to encourage their commercial application. Copies are available to the public at 15 cents each
+from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.
+Predicting Fatigue Life of Metal Bellows
+Structural fatigue due to cyclic stressing is the most Note:
+common mode of failure for metal bellows expansion
+Technical details may be obtained from:
+joints used in ducting. Fatigue failures usually take
+Technology Utilization Officer
+the form of circumferential cracks in the roots or
+Marshall Space Flight Center
+crowns of the convolutions. A method was required
+Huntsville, Alabama 35812
+for predicting the fatigue life of bellows from design
+Reference: B68-10026
+parameters.
+The classical method of presenting fatigue data Patent status:
+in plots of alternating stress vs number of deflection
+No patent action is contemplated by NASA.
+• cycles (commonly called S—N curves) has been applied
+Source: C. M. Daniels
+to bellows formed of various metals, including cor-
+of North American Aviation, Inc.
+rosion-resistant steel, nickel alloys, and aluminum
+under contract to
+alloys. With these data, the expected life of a new
+Marshall Space Flight Center
+bellows design can be determined with reasonable
+accuracy before the bellows is fabricated and tested. (M FS- 14096)
+Category 05
+This document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the
+Aeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use
+Government nor any person acting on behalf of the United States will be free from privately owned rights.

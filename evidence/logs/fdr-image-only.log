@@ -1,0 +1,4 @@
+PROCESS fdr-green-light-packet-page10.pdf: 1/1 page(s)
+  p1: ocr / review
+RUN: /home/user/r04-pdf-ocr-to-docx/outputs/fdr-image-only/run-20261127T141701Z-f086496f2708
+STATUS: review (human review is always required)

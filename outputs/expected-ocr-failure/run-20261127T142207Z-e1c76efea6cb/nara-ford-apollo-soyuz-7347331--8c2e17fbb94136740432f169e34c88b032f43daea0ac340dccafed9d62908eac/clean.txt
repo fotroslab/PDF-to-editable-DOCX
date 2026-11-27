@@ -1,0 +1,2 @@
+[SOURCE PAGE 1 | failed | ocr]
+[PAGE EXTRACTION FAILED: ocr_failed: RuntimeError: Tesseract executable not found: /not-installed/r04-tesseract]

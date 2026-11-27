@@ -1,0 +1,5 @@
+PROCESS nara-ford-apollo-soyuz-7347331.pdf: 1/1 page(s)
+  p1: ocr / failed (ocr_failed)
+RUN: /home/user/r04-pdf-ocr-to-docx/outputs/expected-ocr-failure/run-20261127T142207Z-e1c76efea6cb
+STATUS: failed_or_partial (human review is always required)
+Exit code: 2 (2 is expected for this deliberate failure)

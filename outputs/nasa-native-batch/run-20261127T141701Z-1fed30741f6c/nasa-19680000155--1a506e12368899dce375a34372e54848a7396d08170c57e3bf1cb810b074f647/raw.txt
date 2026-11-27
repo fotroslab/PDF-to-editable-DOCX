@@ -1,0 +1,57 @@
+[SOURCE PAGE 1 | review | native]
+May 1968 Brief 68-10155
+NASA TECH BRIEF
+NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,
+to encourage their commercial application. Copies are available to the public at 15 cents each
+from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.
+Hydra I Data Display System
+Alphameric And
+Strobe Keyboards
+Interface
+Function Switch
+Unit
+Monitor 1
+Interface
+:21-1 Display
+:Mn,,:to:r Output
+Display
+Interface System __J Unit
+SI Monitor 3
+Computer
+I X V Plotter I
+I X V Plotter I
+I
+Paper Tape Output
+I I
+Magnetic Tape Output
+A system has been devised to generate charts, The system operator develops displays on a video
+graphs, printed matter, etc. on slides or conventional monitor screen, using an alphameric keyboard and a
+negatives and positives, and combines these media set of cursor (strobe) controls as input devices. Once
+with a capability of storage on magnetic tape for a display is developed, it may be stored on magnetic
+future updating to accommodate engineering changes tape and recalled at will for updating, review, or
+or contract modifications to be readily added to basic printout. Printout may be by either a teleprinter or
+data. The system has been named Hydra due to its X—Y plotter.
+self-generating feature reminiscent of the monster of The system consists of four groups, input and con-
+Greek mythology. trol equipment, computer, display output, and copy
+(continued overleaf)
+This document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the
+Aeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use
+Government nor any person acting on behalf of the United States will be free from privately owned rights.
+
+[SOURCE PAGE 2 | review | native]
+output. Input and control equipment includes alpha- Note:
+meric and strobe control units and function switch Inquiries concerning this innovation may be di-
+unit. Characters, numerals, and symbols may be rected to:
+entered on the display monitor in either a typewriter Technology Utilization Officer
+mode (for straight copy work) or in a random mode Manned Spacecraft Center
+(as in labeling pictorial displays). The strobes are used Houston, Texas 77058
+to position characters in the random mode and to Reference: B68-10155
+draw lines by means of coordinates supplied by the
+3 monitors. All information is routed to the computer, Patent status:
+which processes it and transfers it to the display sys- No patent action is contemplated by NASA.
+tem. Following display, the data is again routed to Source: Robert L. Hodgkins and Don R. Osgood
+the computer where it is transferred to either paper (M SC- l 1594)
+tape or magnetic tape or both.
+.,
+0
+Brief 68-10155 Category 01

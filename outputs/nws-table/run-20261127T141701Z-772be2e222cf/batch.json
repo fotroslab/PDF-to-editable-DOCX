@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run-20261127T141701Z-772be2e222cf",
+  "created_utc": "2026-11-27T14:17:01.830532+00:00",
+  "environment": {
+    "app": "0.1.0",
+    "python": "3.13.18",
+    "packages": {
+      "pdfplumber": "0.11.11",
+      "pypdfium2": "5.15.2",
+      "pypdf": "6.6.2",
+      "python-docx": "1.2.0",
+      "Pillow": "13.0.0"
+    },
+    "tesseract": "tesseract 5.5.0",
+    "tesseract_path": "/usr/bin/tesseract"
+  },
+  "limits": {
+    "max_file_bytes": 52428800,
+    "max_pdf_pages": 100,
+    "max_inputs": 50,
+    "max_render_pixels": 20000000,
+    "dpi": 300,
+    "page_timeout_seconds": 60,
+    "batch_timeout_seconds": 600
+  },
+  "options": {
+    "ocr_mode": "auto"
+  },
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "files": [
+    {
+      "file_id": "nws-hydrology-dec2020-page2--cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35",
+      "source_name": "nws-hydrology-dec2020-page2.pdf",
+      "sha256": "cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35",
+      "status": "review",
+      "page_count": 1,
+      "selected_pages": [
+        1
+      ],
+      "selection_is_partial": false,
+      "error": null,
+      "directory": "nws-hydrology-dec2020-page2--cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35"
+    }
+  ],
+  "duplicates": [],
+  "completed": true,
+  "status": "review"
+}

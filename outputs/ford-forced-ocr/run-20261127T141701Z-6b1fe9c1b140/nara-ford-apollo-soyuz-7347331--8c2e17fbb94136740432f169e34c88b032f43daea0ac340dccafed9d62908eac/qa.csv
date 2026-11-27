@@ -1,0 +1,2 @@
+file_id,page,status,route,native_alnum,ocr_mean_confidence,blocks,tables,warnings,error_code,error
+nara-ford-apollo-soyuz-7347331--8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac,1,review,ocr,991,92.78,19,0,ocr_forced_native_layer_bypassed | ocr_text_unverified | visual_content_not_reproduced | ocr_reading_order_and_tables_unverified | line_end_hyphens_not_resolved,,

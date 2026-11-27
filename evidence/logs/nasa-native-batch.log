@@ -1,0 +1,18 @@
+PROCESS nasa-19680000026.pdf: 1/1 page(s)
+  p1: native / review
+PROCESS nasa-19680000155.pdf: 2/2 page(s)
+  p1: native / review
+  p2: native / review
+PROCESS nasa-20010011194.pdf: 10/10 page(s)
+  p1: native / review
+  p2: native / review
+  p3: native / review
+  p4: native / review
+  p5: native / review
+  p6: native / review
+  p7: native / review
+  p8: native / review
+  p9: native / review
+  p10: native / review
+RUN: /home/user/r04-pdf-ocr-to-docx/outputs/nasa-native-batch/run-20261127T141701Z-1fed30741f6c
+STATUS: review (human review is always required)

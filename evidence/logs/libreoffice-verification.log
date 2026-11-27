@@ -1,0 +1,75 @@
+{
+  "checked_utc": "2026-11-27T14:17:29.561035+00:00",
+  "editor": "LibreOffice 25.2.3.2 520(Build:2)",
+  "mode": "headless LibreOffice Writer using UNO",
+  "input": "/home/user/r04-pdf-ocr-to-docx/outputs/nws-table/run-20261127T141701Z-772be2e222cf/nws-hydrology-dec2020-page2--cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35/converted.docx",
+  "input_sha256": "e691793c1adeb6ff0536cbd3860fa0e912bcaff4da21e5bb43ef51a041be4481",
+  "output": "/home/user/r04-pdf-ocr-to-docx/evidence/editor/nws-table-edited-in-libreoffice.docx",
+  "output_sha256": "0009de8305a2319d42b6ee937875db40c98beca75eec74d47f7fa6c65e4c4f17",
+  "source_table_rows_including_header": 11,
+  "source_table_columns": 3,
+  "verified_source_table_cells": [
+    [
+      "Location",
+      "River",
+      "% of Normal"
+    ],
+    [
+      "Scottville",
+      "Pere Marquette",
+      "103"
+    ],
+    [
+      "Whitehall",
+      "White",
+      "94"
+    ],
+    [
+      "Evart",
+      "Muskegon",
+      "94"
+    ],
+    [
+      "Mt. Pleasant",
+      "Chippewa",
+      "115"
+    ],
+    [
+      "Lansing",
+      "Grand",
+      "81"
+    ],
+    [
+      "Grand Rapids",
+      "Grand",
+      "94"
+    ],
+    [
+      "East Lansing",
+      "Red Cedar",
+      "84"
+    ],
+    [
+      "Hastings",
+      "Thornapple",
+      "107"
+    ],
+    [
+      "Battle Creek",
+      "Battle Creek",
+      "112"
+    ],
+    [
+      "Battle Creek",
+      "Kalamazoo",
+      "89"
+    ]
+  ],
+  "edited_cell": "A1",
+  "edited_cell_value": "Location [LO EDIT CHECK]",
+  "body_edit_marker": "R04 LIBREOFFICE BODY EDIT CHECK",
+  "all_table_cells_survived_save_and_reopen": true,
+  "body_edit_survived_save_and_reopen": true,
+  "original_input_unchanged": true,
+  "scope": "One sample document only; not a visual-fidelity or Microsoft Word test."
+}

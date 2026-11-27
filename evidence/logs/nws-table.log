@@ -1,0 +1,4 @@
+PROCESS nws-hydrology-dec2020-page2.pdf: 1/1 page(s)
+  p1: native / review
+RUN: /home/user/r04-pdf-ocr-to-docx/outputs/nws-table/run-20261127T141701Z-772be2e222cf
+STATUS: review (human review is always required)

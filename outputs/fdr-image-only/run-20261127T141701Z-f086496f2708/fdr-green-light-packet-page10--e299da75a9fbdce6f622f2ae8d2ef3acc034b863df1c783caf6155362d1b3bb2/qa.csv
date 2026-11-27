@@ -1,0 +1,2 @@
+file_id,page,status,route,native_alnum,ocr_mean_confidence,blocks,tables,warnings,error_code,error
+fdr-green-light-packet-page10--e299da75a9fbdce6f622f2ae8d2ef3acc034b863df1c783caf6155362d1b3bb2,1,review,ocr,0,76.89,14,0,native_layer_unusable_or_missing | ocr_text_unverified | visual_content_not_reproduced | ocr_segmentation_selected_heuristically | low_ocr_confidence | ocr_reading_order_and_tables_unverified,,

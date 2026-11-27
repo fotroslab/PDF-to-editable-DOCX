@@ -1,0 +1,683 @@
+{
+  "schema_version": "1.0",
+  "file_id": "fdr-green-light-packet-page10--e299da75a9fbdce6f622f2ae8d2ef3acc034b863df1c783caf6155362d1b3bb2",
+  "source_name": "fdr-green-light-packet-page10.pdf",
+  "source_path_at_run": "data/sources/fdr-green-light-packet-page10.pdf",
+  "sha256": "e299da75a9fbdce6f622f2ae8d2ef3acc034b863df1c783caf6155362d1b3bb2",
+  "source_bytes": 41539,
+  "status": "review",
+  "error": null,
+  "page_count": 1,
+  "selected_pages": [
+    1
+  ],
+  "selection_is_partial": false,
+  "unselected_pages": [],
+  "coordinate_system": "PDF page points; origin top-left, x right, y down; approximate OCR boxes",
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "native_raw_text": "",
+      "native_quality": {
+        "usable": false,
+        "alphanumeric_characters": 0,
+        "geometric_words": 0,
+        "printable_ratio": 0.0,
+        "isolated_single_letter_ratio": 0.0,
+        "decision": "fewer than 25 alphanumeric characters; fewer than four geometric words; low printable-character ratio"
+      },
+      "image_count": 1,
+      "image_bboxes": [
+        {
+          "bbox": [
+            36.0,
+            36.0,
+            570.18,
+            738.0
+          ]
+        }
+      ],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 0,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "native_layer_unusable_or_missing",
+        "ocr_text_unverified",
+        "visual_content_not_reproduced",
+        "ocr_segmentation_selected_heuristically",
+        "low_ocr_confidence",
+        "ocr_reading_order_and_tables_unverified"
+      ],
+      "native_error": null,
+      "ocr": {
+        "engine": "tesseract",
+        "language": "eng",
+        "mode": "auto",
+        "psm": 6,
+        "dpi": 300,
+        "mean_word_confidence": 76.89,
+        "word_count": 291,
+        "rendered_pixels": [
+          2550,
+          3301
+        ],
+        "candidates": [
+          {
+            "psm": 3,
+            "word_count": 98,
+            "mean_confidence": 59.09,
+            "selection_score": 48.33,
+            "selected": false
+          },
+          {
+            "psm": 6,
+            "word_count": 291,
+            "mean_confidence": 76.89,
+            "selection_score": 208.4,
+            "selected": true
+          }
+        ],
+        "selection_method": "confidence-weighted count of alphanumeric tokens; heuristic, not accuracy",
+        "tsv_file": "ocr/page-0001.tsv"
+      },
+      "ocr_alternates": [
+        {
+          "psm": 3,
+          "raw_text": "HFi og\nJanuary 15, 1942.\nMy dear Judge:-\n\"3\ni re\nan\nat ip\ni\ni =\noA HS alate,\nid tf uae ail\nfe hy Ep Guha\ni Hi siels ag: 3: as\nne ie\nbe HS ea\nef looking at it -- if\npo ae these players are mit?\nfeast 20,000,000\nto at\n— and that in ey judgment is\nHere is another\nteams use 5,000 or 6,\niy Ve a we fll\nof their fellow citisens\nthoroughly worthwhile.\nWith every best wish,\nVery sincerely yours,\n3 Korth Wichigan Avenue,\nog Kenesaw UW. Landis, ‘“\nChicago",
+          "tsv_file": "ocr/page-0001-alternative-psm3.tsv"
+        }
+      ],
+      "status": "review",
+      "route": "ocr",
+      "raw_text": "HFa og\nJanuary 15, 1942.\n—\nMy dear Judge:-\nThank for yours of January fourtecnth. As\nyou will, of course, realise the final decision about’ the\nseball season sust rest with you and the Baseball Club\nowners == so what [ am going to soy is solely o personal\nand mot an official point of view.\nI honestly feel that it would be best for the m7\ncountry to keep baseball going. There will be fewer people\nunemployed and everybody will work longer hours and harder\nthan ever before.\nAnd that means that they ought to have a 7\nchance for recreation and for taking their minds off git\ntheir work even sore than before. at\nBaseball provides a recreation which does\nnot last over two hours or two hours and a half, and\nSais Hen 30-208 Low Cary TENELO one. and, incidentally,\nI hope that oS Geese see Se Senet wee Se\nan opportunity to day shift to see a gaze Ay.\nAs to the thenselves, I mow you\nsith 20 thet individual players who are of active silitary\nor naval age should go, Fi question, into the services,\nEven if the actual quality of the teams is Lowered by the\nEE a oe tee ie ae ce ee\nfies sone Particular aptitude inva teade or profession\nhe ought serve the Government. That, however, is a\nmatter which I imow you can handle with complete justice.\nHere is another of looking at it — if\n900 ‘Reans use 5,000 oF 6,009 players these players ore ain?\na definite recreational asset to at least 20,000,000\nof their fellow citisens — and that in oy judguent is\nthoroughly worthwhile.\nWith every best wish,\nVery sincerely yours,\ngam ig Bw cry ma\nTilinsis.",
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            96.96,
+            42.95,
+            136.08,
+            52.06
+          ],
+          "raw_text": "HFa og",
+          "clean_text": "HFa og",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 52.61,
+          "lines": [
+            {
+              "text": "HFa og",
+              "bbox": [
+                96.96,
+                42.95,
+                136.08,
+                52.06
+              ]
+            }
+          ],
+          "id": "b0001"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.0,
+            143.96,
+            476.16,
+            191.94
+          ],
+          "raw_text": "January 15, 1942.\n—\nMy dear Judge:-",
+          "clean_text": "January 15, 1942. — My dear Judge:-",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 72.55,
+          "lines": [
+            {
+              "text": "January 15, 1942.",
+              "bbox": [
+                363.12,
+                143.96,
+                474.24,
+                159.07
+              ]
+            },
+            {
+              "text": "—",
+              "bbox": [
+                456.24,
+                160.99,
+                476.16,
+                171.07
+              ]
+            },
+            {
+              "text": "My dear Judge:-",
+              "bbox": [
+                102.0,
+                178.99,
+                203.04,
+                191.94
+              ]
+            }
+          ],
+          "id": "b0002"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            182.16,
+            202.02,
+            489.12,
+            215.21
+          ],
+          "raw_text": "Thank for yours of January fourtecnth. As",
+          "clean_text": "Thank for yours of January fourtecnth. As",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 87.45,
+          "lines": [
+            {
+              "text": "Thank for yours of January fourtecnth. As",
+              "bbox": [
+                182.16,
+                202.02,
+                489.12,
+                215.21
+              ]
+            }
+          ],
+          "id": "b0003"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            101.04,
+            202.98,
+            484.08,
+            234.89
+          ],
+          "raw_text": "you will, of course, realise the final decision about’ the",
+          "clean_text": "you will, of course, realise the final decision about’ the",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 72.85,
+          "lines": [
+            {
+              "text": "you will, of course, realise the final decision about’ the",
+              "bbox": [
+                101.04,
+                202.98,
+                484.08,
+                234.89
+              ]
+            }
+          ],
+          "id": "b0004"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            101.04,
+            219.05,
+            477.36,
+            259.84
+          ],
+          "raw_text": "seball season sust rest with you and the Baseball Club\nowners == so what [ am going to soy is solely o personal\nand mot an official point of view.",
+          "clean_text": "seball season sust rest with you and the Baseball Club owners == so what [ am going to soy is solely o personal and mot an official point of view.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 87.93,
+          "lines": [
+            {
+              "text": "seball season sust rest with you and the Baseball Club",
+              "bbox": [
+                117.12,
+                219.05,
+                476.16,
+                237.05
+              ]
+            },
+            {
+              "text": "owners == so what [ am going to soy is solely o personal",
+              "bbox": [
+                101.04,
+                234.65,
+                477.36,
+                248.32
+              ]
+            },
+            {
+              "text": "and mot an official point of view.",
+              "bbox": [
+                101.04,
+                245.93,
+                329.04,
+                259.84
+              ]
+            }
+          ],
+          "id": "b0005"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            101.04,
+            266.08,
+            535.2,
+            316.22
+          ],
+          "raw_text": "I honestly feel that it would be best for the m7\ncountry to keep baseball going. There will be fewer people\nunemployed and everybody will work longer hours and harder\nthan ever before.",
+          "clean_text": "I honestly feel that it would be best for the m7 country to keep baseball going. There will be fewer people unemployed and everybody will work longer hours and harder than ever before.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 86.47,
+          "lines": [
+            {
+              "text": "I honestly feel that it would be best for the m7",
+              "bbox": [
+                183.12,
+                266.08,
+                535.2,
+                281.91
+              ]
+            },
+            {
+              "text": "country to keep baseball going. There will be fewer people",
+              "bbox": [
+                102.0,
+                278.8,
+                496.8,
+                293.19
+              ]
+            },
+            {
+              "text": "unemployed and everybody will work longer hours and harder",
+              "bbox": [
+                101.04,
+                291.03,
+                490.8,
+                304.95
+              ]
+            },
+            {
+              "text": "than ever before.",
+              "bbox": [
+                102.0,
+                303.03,
+                215.04,
+                316.22
+              ]
+            }
+          ],
+          "id": "b0006"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.0,
+            325.1,
+            528.0,
+            363.01
+          ],
+          "raw_text": "And that means that they ought to have a 7\nchance for recreation and for taking their minds off git\ntheir work even sore than before. at",
+          "clean_text": "And that means that they ought to have a 7 chance for recreation and for taking their minds off git their work even sore than before. at",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 80.23,
+          "lines": [
+            {
+              "text": "And that means that they ought to have a 7",
+              "bbox": [
+                182.16,
+                325.1,
+                524.16,
+                338.3
+              ]
+            },
+            {
+              "text": "chance for recreation and for taking their minds off git",
+              "bbox": [
+                102.0,
+                328.94,
+                528.0,
+                349.81
+              ]
+            },
+            {
+              "text": "their work even sore than before. at",
+              "bbox": [
+                102.96,
+                345.98,
+                500.16,
+                363.01
+              ]
+            }
+          ],
+          "id": "b0007"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            101.04,
+            369.97,
+            488.16,
+            415.07
+          ],
+          "raw_text": "Baseball provides a recreation which does\nnot last over two hours or two hours and a half, and\nSais Hen 30-208 Low Cary TENELO one. and, incidentally,",
+          "clean_text": "Baseball provides a recreation which does not last over two hours or two hours and a half, and Sais Hen 30-208 Low Cary TENELO one. and, incidentally,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 71.89,
+          "lines": [
+            {
+              "text": "Baseball provides a recreation which does",
+              "bbox": [
+                182.16,
+                369.97,
+                456.48,
+                382.92
+              ]
+            },
+            {
+              "text": "not last over two hours or two hours and a half, and",
+              "bbox": [
+                101.04,
+                380.28,
+                450.24,
+                394.2
+              ]
+            },
+            {
+              "text": "Sais Hen 30-208 Low Cary TENELO one. and, incidentally,",
+              "bbox": [
+                101.04,
+                391.08,
+                488.16,
+                415.07
+              ]
+            }
+          ],
+          "id": "b0008"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.96,
+            403.08,
+            495.12,
+            428.99
+          ],
+          "raw_text": "I hope that oS Geese see Se Senet wee Se\nan opportunity to day shift to see a gaze Ay.",
+          "clean_text": "I hope that oS Geese see Se Senet wee Se an opportunity to day shift to see a gaze Ay.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 61.26,
+          "lines": [
+            {
+              "text": "I hope that oS Geese see Se Senet wee Se",
+              "bbox": [
+                102.96,
+                403.08,
+                476.16,
+                427.07
+              ]
+            },
+            {
+              "text": "an opportunity to day shift to see a gaze Ay.",
+              "bbox": [
+                102.96,
+                414.11,
+                495.12,
+                428.99
+              ]
+            }
+          ],
+          "id": "b0009"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            100.08,
+            438.11,
+            501.12,
+            540.32
+          ],
+          "raw_text": "As to the thenselves, I mow you\nsith 20 thet individual players who are of active silitary\nor naval age should go, Fi question, into the services,\nEven if the actual quality of the teams is Lowered by the\nEE a oe tee ie ae ce ee\nfies sone Particular aptitude inva teade or profession\nhe ought serve the Government. That, however, is a\nmatter which I imow you can handle with complete justice.",
+          "clean_text": "As to the thenselves, I mow you sith 20 thet individual players who are of active silitary or naval age should go, Fi question, into the services, Even if the actual quality of the teams is Lowered by the EE a oe tee ie ae ce ee fies sone Particular aptitude inva teade or profession he ought serve the Government. That, however, is a matter which I imow you can handle with complete justice.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 76.31,
+          "lines": [
+            {
+              "text": "As to the thenselves, I mow you",
+              "bbox": [
+                183.12,
+                438.11,
+                451.2,
+                451.06
+              ]
+            },
+            {
+              "text": "sith 20 thet individual players who are of active silitary",
+              "bbox": [
+                102.0,
+                438.11,
+                490.32,
+                470.98
+              ]
+            },
+            {
+              "text": "or naval age should go, Fi question, into the services,",
+              "bbox": [
+                101.04,
+                458.98,
+                501.12,
+                472.9
+              ]
+            },
+            {
+              "text": "Even if the actual quality of the teams is Lowered by the",
+              "bbox": [
+                101.04,
+                464.98,
+                481.92,
+                484.17
+              ]
+            },
+            {
+              "text": "EE a oe tee ie ae ce ee",
+              "bbox": [
+                102.0,
+                481.29,
+                463.44,
+                505.05
+              ]
+            },
+            {
+              "text": "fies sone Particular aptitude inva teade or profession",
+              "bbox": [
+                100.08,
+                493.05,
+                455.52,
+                526.88
+              ]
+            },
+            {
+              "text": "he ought serve the Government. That, however, is a",
+              "bbox": [
+                100.08,
+                510.09,
+                463.2,
+                529.28
+              ]
+            },
+            {
+              "text": "matter which I imow you can handle with complete justice.",
+              "bbox": [
+                100.08,
+                526.88,
+                481.2,
+                540.32
+              ]
+            }
+          ],
+          "id": "b0010"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            101.04,
+            548.95,
+            534.24,
+            607.02
+          ],
+          "raw_text": "Here is another of looking at it — if\n900 ‘Reans use 5,000 oF 6,009 players these players ore ain?\na definite recreational asset to at least 20,000,000\nof their fellow citisens — and that in oy judguent is\nthoroughly worthwhile.",
+          "clean_text": "Here is another of looking at it — if 900 ‘Reans use 5,000 oF 6,009 players these players ore ain? a definite recreational asset to at least 20,000,000 of their fellow citisens — and that in oy judguent is thoroughly worthwhile.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 77.95,
+          "lines": [
+            {
+              "text": "Here is another of looking at it — if",
+              "bbox": [
+                181.2,
+                548.95,
+                463.92,
+                563.35
+              ]
+            },
+            {
+              "text": "900 ‘Reans use 5,000 oF 6,009 players these players ore ain?",
+              "bbox": [
+                101.04,
+                552.07,
+                534.24,
+                574.63
+              ]
+            },
+            {
+              "text": "a definite recreational asset to at least 20,000,000",
+              "bbox": [
+                102.0,
+                566.95,
+                450.24,
+                584.94
+              ]
+            },
+            {
+              "text": "of their fellow citisens — and that in oy judguent is",
+              "bbox": [
+                102.0,
+                583.02,
+                462.24,
+                597.42
+              ]
+            },
+            {
+              "text": "thoroughly worthwhile.",
+              "bbox": [
+                101.04,
+                594.06,
+                248.16,
+                607.02
+              ]
+            }
+          ],
+          "id": "b0011"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            183.12,
+            617.09,
+            322.56,
+            631.01
+          ],
+          "raw_text": "With every best wish,",
+          "clean_text": "With every best wish,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 83.7,
+          "lines": [
+            {
+              "text": "With every best wish,",
+              "bbox": [
+                183.12,
+                617.09,
+                322.56,
+                631.01
+              ]
+            }
+          ],
+          "id": "b0012"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            308.16,
+            640.13,
+            448.08,
+            653.08
+          ],
+          "raw_text": "Very sincerely yours,",
+          "clean_text": "Very sincerely yours,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 92.76,
+          "lines": [
+            {
+              "text": "Very sincerely yours,",
+              "bbox": [
+                308.16,
+                640.13,
+                448.08,
+                653.08
+              ]
+            }
+          ],
+          "id": "b0013"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.0,
+            671.8,
+            246.48,
+            715.94
+          ],
+          "raw_text": "gam ig Bw cry ma\nTilinsis.",
+          "clean_text": "gam ig Bw cry ma Tilinsis.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 23.54,
+          "lines": [
+            {
+              "text": "gam ig Bw cry ma",
+              "bbox": [
+                102.0,
+                671.8,
+                246.48,
+                696.03
+              ]
+            },
+            {
+              "text": "Tilinsis.",
+              "bbox": [
+                102.0,
+                696.99,
+                161.04,
+                715.94
+              ]
+            }
+          ],
+          "id": "b0014"
+        }
+      ],
+      "layout": {
+        "columns": null,
+        "column_boundary_x": null,
+        "table_candidates": 0,
+        "line_end_hyphens": false,
+        "ordering": "Tesseract TSV block/paragraph/line order"
+      },
+      "error_code": null,
+      "error": null
+    }
+  ],
+  "worker_diagnostics": []
+}

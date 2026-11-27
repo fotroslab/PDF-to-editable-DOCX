@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "run_id": "run-20261127T141701Z-6b1fe9c1b140",
+  "created_utc": "2026-11-27T14:17:01.771726+00:00",
+  "environment": {
+    "app": "0.1.0",
+    "python": "3.13.18",
+    "packages": {
+      "pdfplumber": "0.11.11",
+      "pypdfium2": "5.15.2",
+      "pypdf": "6.6.2",
+      "python-docx": "1.2.0",
+      "Pillow": "13.0.0"
+    },
+    "tesseract": "tesseract 5.5.0",
+    "tesseract_path": "/usr/bin/tesseract"
+  },
+  "limits": {
+    "max_file_bytes": 52428800,
+    "max_pdf_pages": 100,
+    "max_inputs": 50,
+    "max_render_pixels": 20000000,
+    "dpi": 300,
+    "page_timeout_seconds": 60,
+    "batch_timeout_seconds": 600
+  },
+  "options": {
+    "ocr_mode": "force"
+  },
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "files": [
+    {
+      "file_id": "nara-ford-apollo-soyuz-7347331--8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac",
+      "source_name": "nara-ford-apollo-soyuz-7347331.pdf",
+      "sha256": "8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac",
+      "status": "review",
+      "page_count": 1,
+      "selected_pages": [
+        1
+      ],
+      "selection_is_partial": false,
+      "error": null,
+      "directory": "nara-ford-apollo-soyuz-7347331--8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac"
+    }
+  ],
+  "duplicates": [],
+  "completed": true,
+  "status": "review"
+}

@@ -1,0 +1,1694 @@
+{
+  "schema_version": "1.0",
+  "file_id": "nasa-19680000155--1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647",
+  "source_name": "nasa-19680000155.pdf",
+  "source_path_at_run": "data/sources/nasa-19680000155.pdf",
+  "sha256": "1a506e12368899dce375a34372e54848a7396d08170c57e3bf1cb810b074f647",
+  "source_bytes": 78639,
+  "status": "review",
+  "error": null,
+  "page_count": 2,
+  "selected_pages": [
+    1,
+    2
+  ],
+  "selection_is_partial": false,
+  "unselected_pages": [],
+  "coordinate_system": "PDF page points; origin top-left, x right, y down; approximate OCR boxes",
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "native_raw_text": "May 1968 Brief 68-10155\nNASA TECH BRIEF\nNASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.\nHydra I Data Display System\nAlphameric And\nStrobe Keyboards\nInterface\nFunction Switch\nUnit\nMonitor 1\nInterface\n:21-1 Display\n:Mn,,:to:r Output\nDisplay\nInterface System __J Unit\nSI Monitor 3\nComputer\nI X V Plotter I\nI X V Plotter I\nI\nPaper Tape Output\nI I\nMagnetic Tape Output\nA system has been devised to generate charts, The system operator develops displays on a video\ngraphs, printed matter, etc. on slides or conventional monitor screen, using an alphameric keyboard and a\nnegatives and positives, and combines these media set of cursor (strobe) controls as input devices. Once\nwith a capability of storage on magnetic tape for a display is developed, it may be stored on magnetic\nfuture updating to accommodate engineering changes tape and recalled at will for updating, review, or\nor contract modifications to be readily added to basic printout. Printout may be by either a teleprinter or\ndata. The system has been named Hydra due to its X—Y plotter.\nself-generating feature reminiscent of the monster of The system consists of four groups, input and con-\nGreek mythology. trol equipment, computer, display output, and copy\n(continued overleaf)\nThis document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the\nAeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use\nGovernment nor any person acting on behalf of the United States will be free from privately owned rights.",
+      "native_quality": {
+        "usable": true,
+        "alphanumeric_characters": 1514,
+        "geometric_words": 292,
+        "printable_ratio": 1.0,
+        "isolated_single_letter_ratio": 0.0345,
+        "decision": "usable native layer"
+      },
+      "image_count": 1,
+      "image_bboxes": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            566.0,
+            751.0
+          ]
+        }
+      ],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 0,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "visual_content_not_reproduced",
+        "image_text_not_separately_ocrd",
+        "native_layer_may_be_preexisting_ocr",
+        "multi_column_order_is_heuristic",
+        "line_end_hyphens_not_resolved"
+      ],
+      "native_error": null,
+      "ocr": null,
+      "status": "review",
+      "route": "native",
+      "raw_text": "May 1968 Brief 68-10155\nNASA TECH BRIEF\nNASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.\nHydra I Data Display System\nAlphameric And\nStrobe Keyboards\nInterface\nFunction Switch\nUnit\nMonitor 1\nInterface\n:21-1 Display\n:Mn,,:to:r Output\nDisplay\nInterface System __J Unit\nSI Monitor 3\nComputer\nI X V Plotter I\nI X V Plotter I\nI\nPaper Tape Output\nI I\nMagnetic Tape Output\nA system has been devised to generate charts, The system operator develops displays on a video\ngraphs, printed matter, etc. on slides or conventional monitor screen, using an alphameric keyboard and a\nnegatives and positives, and combines these media set of cursor (strobe) controls as input devices. Once\nwith a capability of storage on magnetic tape for a display is developed, it may be stored on magnetic\nfuture updating to accommodate engineering changes tape and recalled at will for updating, review, or\nor contract modifications to be readily added to basic printout. Printout may be by either a teleprinter or\ndata. The system has been named Hydra due to its X—Y plotter.\nself-generating feature reminiscent of the monster of The system consists of four groups, input and con-\nGreek mythology. trol equipment, computer, display output, and copy\n(continued overleaf)\nThis document was prepared under the sponsorship of the National Government assumes any liability resulting from the use of the\nAeronautics and Space Administration. Neither the United States information contained in this document, or warrants that such use\nGovernment nor any person acting on behalf of the United States will be free from privately owned rights.",
+      "width_pt": 566.0,
+      "height_pt": 751.0,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            49.9,
+            30.07,
+            90.32,
+            40.07
+          ],
+          "raw_text": "May 1968",
+          "clean_text": "May 1968",
+          "lines": [
+            {
+              "text": "May 1968",
+              "bbox": [
+                49.9,
+                30.07,
+                90.32,
+                40.07
+              ]
+            }
+          ],
+          "id": "b0001",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            477.35,
+            30.82,
+            534.43,
+            40.82
+          ],
+          "raw_text": "Brief 68-10155",
+          "clean_text": "Brief 68-10155",
+          "lines": [
+            {
+              "text": "Brief 68-10155",
+              "bbox": [
+                477.35,
+                30.82,
+                534.43,
+                40.82
+              ]
+            }
+          ],
+          "id": "b0002",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            180.95,
+            73.75,
+            407.45,
+            95.75
+          ],
+          "raw_text": "NASA TECH BRIEF",
+          "clean_text": "NASA TECH BRIEF",
+          "lines": [
+            {
+              "text": "NASA TECH BRIEF",
+              "bbox": [
+                180.95,
+                73.75,
+                407.45,
+                95.75
+              ]
+            }
+          ],
+          "id": "b0003",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            77.05,
+            142.42,
+            504.81,
+            176.17
+          ],
+          "raw_text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,\nto encourage their commercial application. Copies are available to the public at 15 cents each\nfrom the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+          "clean_text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program, to encourage their commercial application. Copies are available to the public at 15 cents each from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+          "lines": [
+            {
+              "text": "NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program,",
+              "bbox": [
+                77.05,
+                142.42,
+                504.81,
+                152.42
+              ]
+            },
+            {
+              "text": "to encourage their commercial application. Copies are available to the public at 15 cents each",
+              "bbox": [
+                77.05,
+                154.17,
+                502.87,
+                164.17
+              ]
+            },
+            {
+              "text": "from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.",
+              "bbox": [
+                77.05,
+                166.17,
+                502.81,
+                176.17
+              ]
+            }
+          ],
+          "id": "b0004",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            194.15,
+            212.03,
+            370.8,
+            224.03
+          ],
+          "raw_text": "Hydra I Data Display System",
+          "clean_text": "Hydra I Data Display System",
+          "lines": [
+            {
+              "text": "Hydra I Data Display System",
+              "bbox": [
+                194.15,
+                212.03,
+                370.8,
+                224.03
+              ]
+            }
+          ],
+          "id": "b0005",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            126.7,
+            251.45,
+            188.2,
+            269.55
+          ],
+          "raw_text": "Alphameric And\nStrobe Keyboards",
+          "clean_text": "Alphameric And Strobe Keyboards",
+          "lines": [
+            {
+              "text": "Alphameric And",
+              "bbox": [
+                129.1,
+                251.45,
+                183.31,
+                260.45
+              ]
+            },
+            {
+              "text": "Strobe Keyboards",
+              "bbox": [
+                126.7,
+                260.55,
+                188.2,
+                269.55
+              ]
+            }
+          ],
+          "id": "b0006",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            127.7,
+            280.25,
+            183.4,
+            289.25
+          ],
+          "raw_text": "Function Switch",
+          "clean_text": "Function Switch",
+          "lines": [
+            {
+              "text": "Function Switch",
+              "bbox": [
+                127.7,
+                280.25,
+                183.4,
+                289.25
+              ]
+            }
+          ],
+          "id": "b0007",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            148.8,
+            289.1,
+            161.12,
+            298.1
+          ],
+          "raw_text": "Unit",
+          "clean_text": "Unit",
+          "lines": [
+            {
+              "text": "Unit",
+              "bbox": [
+                148.8,
+                289.1,
+                161.12,
+                298.1
+              ]
+            }
+          ],
+          "id": "b0008",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            116.15,
+            318.15,
+            146.6,
+            327.15
+          ],
+          "raw_text": "Monitor 1",
+          "clean_text": "Monitor 1",
+          "lines": [
+            {
+              "text": "Monitor 1",
+              "bbox": [
+                116.15,
+                318.15,
+                146.6,
+                327.15
+              ]
+            }
+          ],
+          "id": "b0009",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            145.9,
+            326.07,
+            193.49,
+            350.07
+          ],
+          "raw_text": ":21-1",
+          "clean_text": ":21-1",
+          "lines": [
+            {
+              "text": ":21-1",
+              "bbox": [
+                145.9,
+                326.07,
+                193.49,
+                350.07
+              ]
+            }
+          ],
+          "id": "b0010",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            116.15,
+            328.0,
+            244.01,
+            346.85
+          ],
+          "raw_text": "Display\n:Mn,,:to:r",
+          "clean_text": "Display :Mn,,:to:r",
+          "lines": [
+            {
+              "text": "Display",
+              "bbox": [
+                221.05,
+                328.0,
+                244.01,
+                337.0
+              ]
+            },
+            {
+              "text": ":Mn,,:to:r",
+              "bbox": [
+                116.15,
+                337.85,
+                143.8,
+                346.85
+              ]
+            }
+          ],
+          "id": "b0011",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            218.4,
+            336.9,
+            247.82,
+            354.75
+          ],
+          "raw_text": "Output\nInterface",
+          "clean_text": "Output Interface",
+          "lines": [
+            {
+              "text": "Output",
+              "bbox": [
+                221.3,
+                336.9,
+                245.05,
+                345.9
+              ]
+            },
+            {
+              "text": "Interface",
+              "bbox": [
+                218.4,
+                345.75,
+                247.82,
+                354.75
+              ]
+            }
+          ],
+          "id": "b0012",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            7.45,
+            356.43,
+            92.2,
+            375.43
+          ],
+          "raw_text": "SI",
+          "clean_text": "SI",
+          "lines": [
+            {
+              "text": "SI",
+              "bbox": [
+                7.45,
+                356.43,
+                92.2,
+                375.43
+              ]
+            }
+          ],
+          "id": "b0013",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            117.35,
+            358.5,
+            151.06,
+            367.5
+          ],
+          "raw_text": "Monitor 3",
+          "clean_text": "Monitor 3",
+          "lines": [
+            {
+              "text": "Monitor 3",
+              "bbox": [
+                117.35,
+                358.5,
+                151.06,
+                367.5
+              ]
+            }
+          ],
+          "id": "b0014",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.5,
+            426.85,
+            103.88,
+            435.85
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                102.5,
+                426.85,
+                103.88,
+                435.85
+              ]
+            }
+          ],
+          "id": "b0015",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            150.7,
+            426.6,
+            188.05,
+            435.6
+          ],
+          "raw_text": "X V Plotter",
+          "clean_text": "X V Plotter",
+          "lines": [
+            {
+              "text": "X V Plotter",
+              "bbox": [
+                150.7,
+                426.6,
+                188.05,
+                435.6
+              ]
+            }
+          ],
+          "id": "b0016",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            236.9,
+            426.85,
+            237.68,
+            435.85
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                236.9,
+                426.85,
+                237.68,
+                435.85
+              ]
+            }
+          ],
+          "id": "b0017",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.25,
+            455.65,
+            103.69,
+            464.65
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                102.25,
+                455.65,
+                103.69,
+                464.65
+              ]
+            }
+          ],
+          "id": "b0018",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            150.7,
+            454.75,
+            187.63,
+            463.75
+          ],
+          "raw_text": "X V Plotter",
+          "clean_text": "X V Plotter",
+          "lines": [
+            {
+              "text": "X V Plotter",
+              "bbox": [
+                150.7,
+                454.75,
+                187.63,
+                463.75
+              ]
+            }
+          ],
+          "id": "b0019",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            236.9,
+            455.65,
+            237.68,
+            464.65
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                236.9,
+                455.65,
+                237.68,
+                464.65
+              ]
+            }
+          ],
+          "id": "b0020",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            236.9,
+            485.61,
+            237.57,
+            507.61
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                236.9,
+                485.61,
+                237.57,
+                507.61
+              ]
+            }
+          ],
+          "id": "b0021",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            137.05,
+            493.85,
+            201.64,
+            502.85
+          ],
+          "raw_text": "Paper Tape Output",
+          "clean_text": "Paper Tape Output",
+          "lines": [
+            {
+              "text": "Paper Tape Output",
+              "bbox": [
+                137.05,
+                493.85,
+                201.64,
+                502.85
+              ]
+            }
+          ],
+          "id": "b0022",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            102.0,
+            514.4,
+            103.41,
+            536.4
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                102.0,
+                514.4,
+                103.41,
+                536.4
+              ]
+            }
+          ],
+          "id": "b0023",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            236.65,
+            514.4,
+            237.32,
+            536.4
+          ],
+          "raw_text": "I",
+          "clean_text": "I",
+          "lines": [
+            {
+              "text": "I",
+              "bbox": [
+                236.65,
+                514.4,
+                237.32,
+                536.4
+              ]
+            }
+          ],
+          "id": "b0024",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            129.6,
+            523.1,
+            207.83,
+            532.1
+          ],
+          "raw_text": "Magnetic Tape Output",
+          "clean_text": "Magnetic Tape Output",
+          "lines": [
+            {
+              "text": "Magnetic Tape Output",
+              "bbox": [
+                129.6,
+                523.1,
+                207.83,
+                532.1
+              ]
+            }
+          ],
+          "id": "b0025",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            50.15,
+            558.32,
+            277.67,
+            663.62
+          ],
+          "raw_text": "A system has been devised to generate charts,\ngraphs, printed matter, etc. on slides or conventional\nnegatives and positives, and combines these media\nwith a capability of storage on magnetic tape for\nfuture updating to accommodate engineering changes\nor contract modifications to be readily added to basic\ndata. The system has been named Hydra due to its\nself-generating feature reminiscent of the monster of\nGreek mythology.",
+          "clean_text": "A system has been devised to generate charts, graphs, printed matter, etc. on slides or conventional negatives and positives, and combines these media with a capability of storage on magnetic tape for future updating to accommodate engineering changes or contract modifications to be readily added to basic data. The system has been named Hydra due to its self-generating feature reminiscent of the monster of Greek mythology.",
+          "lines": [
+            {
+              "text": "A system has been devised to generate charts,",
+              "bbox": [
+                61.2,
+                558.32,
+                277.48,
+                568.32
+              ]
+            },
+            {
+              "text": "graphs, printed matter, etc. on slides or conventional",
+              "bbox": [
+                50.9,
+                570.32,
+                277.67,
+                580.32
+              ]
+            },
+            {
+              "text": "negatives and positives, and combines these media",
+              "bbox": [
+                51.1,
+                582.12,
+                276.46,
+                592.12
+              ]
+            },
+            {
+              "text": "with a capability of storage on magnetic tape for",
+              "bbox": [
+                50.65,
+                594.07,
+                277.45,
+                604.07
+              ]
+            },
+            {
+              "text": "future updating to accommodate engineering changes",
+              "bbox": [
+                50.9,
+                606.07,
+                275.73,
+                616.07
+              ]
+            },
+            {
+              "text": "or contract modifications to be readily added to basic",
+              "bbox": [
+                50.4,
+                618.07,
+                275.9,
+                628.07
+              ]
+            },
+            {
+              "text": "data. The system has been named Hydra due to its",
+              "bbox": [
+                50.4,
+                630.07,
+                276.99,
+                640.07
+              ]
+            },
+            {
+              "text": "self-generating feature reminiscent of the monster of",
+              "bbox": [
+                50.15,
+                641.87,
+                275.38,
+                651.87
+              ]
+            },
+            {
+              "text": "Greek mythology.",
+              "bbox": [
+                50.15,
+                653.62,
+                125.1,
+                663.62
+              ]
+            }
+          ],
+          "id": "b0026",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            53.05,
+            696.6,
+            284.61,
+            705.6
+          ],
+          "raw_text": "This document was prepared under the sponsorship of the National",
+          "clean_text": "This document was prepared under the sponsorship of the National",
+          "lines": [
+            {
+              "text": "This document was prepared under the sponsorship of the National",
+              "bbox": [
+                53.05,
+                696.6,
+                284.61,
+                705.6
+              ]
+            }
+          ],
+          "id": "b0027",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            53.3,
+            704.55,
+            283.08,
+            721.7
+          ],
+          "raw_text": "Aeronautics and Space Administration. Neither the United States\nGovernment nor any person acting on behalf of the United States",
+          "clean_text": "Aeronautics and Space Administration. Neither the United States Government nor any person acting on behalf of the United States",
+          "lines": [
+            {
+              "text": "Aeronautics and Space Administration. Neither the United States",
+              "bbox": [
+                53.3,
+                704.55,
+                283.08,
+                713.55
+              ]
+            },
+            {
+              "text": "Government nor any person acting on behalf of the United States",
+              "bbox": [
+                53.3,
+                712.7,
+                283.07,
+                721.7
+              ]
+            }
+          ],
+          "id": "b0028",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            301.9,
+            267.5,
+            329.72,
+            276.5
+          ],
+          "raw_text": "Interface",
+          "clean_text": "Interface",
+          "lines": [
+            {
+              "text": "Interface",
+              "bbox": [
+                301.9,
+                267.5,
+                329.72,
+                276.5
+              ]
+            }
+          ],
+          "id": "b0029",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            364.1,
+            322.02,
+            392.12,
+            346.02
+          ],
+          "raw_text": "Interface",
+          "clean_text": "Interface",
+          "lines": [
+            {
+              "text": "Interface",
+              "bbox": [
+                364.1,
+                322.02,
+                392.12,
+                346.02
+              ]
+            }
+          ],
+          "id": "b0030",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            295.9,
+            333.3,
+            321.34,
+            351.15
+          ],
+          "raw_text": "Display\nSystem",
+          "clean_text": "Display System",
+          "lines": [
+            {
+              "text": "Display",
+              "bbox": [
+                296.15,
+                333.3,
+                321.07,
+                342.3
+              ]
+            },
+            {
+              "text": "System",
+              "bbox": [
+                295.9,
+                342.15,
+                321.34,
+                351.15
+              ]
+            }
+          ],
+          "id": "b0031",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            372.5,
+            342.65,
+            384.66,
+            351.65
+          ],
+          "raw_text": "Unit",
+          "clean_text": "Unit",
+          "lines": [
+            {
+              "text": "Unit",
+              "bbox": [
+                372.5,
+                342.65,
+                384.66,
+                351.65
+              ]
+            }
+          ],
+          "id": "b0032",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            337.45,
+            345.42,
+            348.56,
+            355.42
+          ],
+          "raw_text": "__J",
+          "clean_text": "__J",
+          "lines": [
+            {
+              "text": "__J",
+              "bbox": [
+                337.45,
+                345.42,
+                348.56,
+                355.42
+              ]
+            }
+          ],
+          "id": "b0033",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            436.1,
+            390.15,
+            468.14,
+            399.15
+          ],
+          "raw_text": "Computer",
+          "clean_text": "Computer",
+          "lines": [
+            {
+              "text": "Computer",
+              "bbox": [
+                436.1,
+                390.15,
+                468.14,
+                399.15
+              ]
+            }
+          ],
+          "id": "b0034",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            301.45,
+            558.82,
+            529.98,
+            664.32
+          ],
+          "raw_text": "The system operator develops displays on a video\nmonitor screen, using an alphameric keyboard and a\nset of cursor (strobe) controls as input devices. Once\na display is developed, it may be stored on magnetic\ntape and recalled at will for updating, review, or\nprintout. Printout may be by either a teleprinter or\nX—Y plotter.\nThe system consists of four groups, input and con-\ntrol equipment, computer, display output, and copy",
+          "clean_text": "The system operator develops displays on a video monitor screen, using an alphameric keyboard and a set of cursor (strobe) controls as input devices. Once a display is developed, it may be stored on magnetic tape and recalled at will for updating, review, or printout. Printout may be by either a teleprinter or X—Y plotter. The system consists of four groups, input and con-\ntrol equipment, computer, display output, and copy",
+          "lines": [
+            {
+              "text": "The system operator develops displays on a video",
+              "bbox": [
+                312.0,
+                558.82,
+                527.07,
+                568.82
+              ]
+            },
+            {
+              "text": "monitor screen, using an alphameric keyboard and a",
+              "bbox": [
+                302.4,
+                570.82,
+                527.95,
+                580.82
+              ]
+            },
+            {
+              "text": "set of cursor (strobe) controls as input devices. Once",
+              "bbox": [
+                302.15,
+                582.82,
+                527.1,
+                592.82
+              ]
+            },
+            {
+              "text": "a display is developed, it may be stored on magnetic",
+              "bbox": [
+                301.9,
+                594.57,
+                528.07,
+                604.57
+              ]
+            },
+            {
+              "text": "tape and recalled at will for updating, review, or",
+              "bbox": [
+                301.7,
+                606.57,
+                527.19,
+                616.57
+              ]
+            },
+            {
+              "text": "printout. Printout may be by either a teleprinter or",
+              "bbox": [
+                301.7,
+                618.57,
+                527.36,
+                628.57
+              ]
+            },
+            {
+              "text": "X—Y plotter.",
+              "bbox": [
+                301.7,
+                630.32,
+                351.69,
+                640.32
+              ]
+            },
+            {
+              "text": "The system consists of four groups, input and con-",
+              "bbox": [
+                311.3,
+                642.57,
+                529.98,
+                652.57
+              ]
+            },
+            {
+              "text": "trol equipment, computer, display output, and copy",
+              "bbox": [
+                301.45,
+                654.32,
+                528.68,
+                664.32
+              ]
+            }
+          ],
+          "id": "b0035",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            481.7,
+            668.65,
+            531.19,
+            675.65
+          ],
+          "raw_text": "(continued overleaf)",
+          "clean_text": "(continued overleaf)",
+          "lines": [
+            {
+              "text": "(continued overleaf)",
+              "bbox": [
+                481.7,
+                668.65,
+                531.19,
+                675.65
+              ]
+            }
+          ],
+          "id": "b0036",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            308.9,
+            697.35,
+            537.9,
+            706.35
+          ],
+          "raw_text": "Government assumes any liability resulting from the use of the",
+          "clean_text": "Government assumes any liability resulting from the use of the",
+          "lines": [
+            {
+              "text": "Government assumes any liability resulting from the use of the",
+              "bbox": [
+                308.9,
+                697.35,
+                537.9,
+                706.35
+              ]
+            }
+          ],
+          "id": "b0037",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            308.9,
+            705.3,
+            537.79,
+            714.3
+          ],
+          "raw_text": "information contained in this document, or warrants that such use",
+          "clean_text": "information contained in this document, or warrants that such use",
+          "lines": [
+            {
+              "text": "information contained in this document, or warrants that such use",
+              "bbox": [
+                308.9,
+                705.3,
+                537.79,
+                714.3
+              ]
+            }
+          ],
+          "id": "b0038",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            308.9,
+            713.2,
+            443.43,
+            722.2
+          ],
+          "raw_text": "will be free from privately owned rights.",
+          "clean_text": "will be free from privately owned rights.",
+          "lines": [
+            {
+              "text": "will be free from privately owned rights.",
+              "bbox": [
+                308.9,
+                713.2,
+                443.43,
+                722.2
+              ]
+            }
+          ],
+          "id": "b0039",
+          "source": "native_pdf_text"
+        }
+      ],
+      "layout": {
+        "columns": 2,
+        "column_boundary_x": 294.32,
+        "table_candidates": 0,
+        "line_end_hyphens": true
+      },
+      "error_code": null,
+      "error": null
+    },
+    {
+      "page": 2,
+      "native_raw_text": "output. Input and control equipment includes alpha- Note:\nmeric and strobe control units and function switch Inquiries concerning this innovation may be di-\nunit. Characters, numerals, and symbols may be rected to:\nentered on the display monitor in either a typewriter Technology Utilization Officer\nmode (for straight copy work) or in a random mode Manned Spacecraft Center\n(as in labeling pictorial displays). The strobes are used Houston, Texas 77058\nto position characters in the random mode and to Reference: B68-10155\ndraw lines by means of coordinates supplied by the\n3 monitors. All information is routed to the computer, Patent status:\nwhich processes it and transfers it to the display sys- No patent action is contemplated by NASA.\ntem. Following display, the data is again routed to Source: Robert L. Hodgkins and Don R. Osgood\nthe computer where it is transferred to either paper (M SC- l 1594)\ntape or magnetic tape or both.\n.,\n0\nBrief 68-10155 Category 01",
+      "native_quality": {
+        "usable": true,
+        "alphanumeric_characters": 779,
+        "geometric_words": 159,
+        "printable_ratio": 1.0,
+        "isolated_single_letter_ratio": 0.0329,
+        "decision": "usable native layer"
+      },
+      "image_count": 1,
+      "image_bboxes": [
+        {
+          "bbox": [
+            0.0,
+            0.0,
+            571.0,
+            752.0
+          ]
+        }
+      ],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 0,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "visual_content_not_reproduced",
+        "image_text_not_separately_ocrd",
+        "native_layer_may_be_preexisting_ocr",
+        "multi_column_order_is_heuristic",
+        "line_end_hyphens_not_resolved",
+        "possible_notes_are_not_native_footnotes"
+      ],
+      "native_error": null,
+      "ocr": null,
+      "status": "review",
+      "route": "native",
+      "raw_text": "output. Input and control equipment includes alpha- Note:\nmeric and strobe control units and function switch Inquiries concerning this innovation may be di-\nunit. Characters, numerals, and symbols may be rected to:\nentered on the display monitor in either a typewriter Technology Utilization Officer\nmode (for straight copy work) or in a random mode Manned Spacecraft Center\n(as in labeling pictorial displays). The strobes are used Houston, Texas 77058\nto position characters in the random mode and to Reference: B68-10155\ndraw lines by means of coordinates supplied by the\n3 monitors. All information is routed to the computer, Patent status:\nwhich processes it and transfers it to the display sys- No patent action is contemplated by NASA.\ntem. Following display, the data is again routed to Source: Robert L. Hodgkins and Don R. Osgood\nthe computer where it is transferred to either paper (M SC- l 1594)\ntape or magnetic tape or both.\n.,\n0\nBrief 68-10155 Category 01",
+      "width_pt": 571.0,
+      "height_pt": 752.0,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            33.85,
+            38.97,
+            263.47,
+            193.47
+          ],
+          "raw_text": "output. Input and control equipment includes alpha-\nmeric and strobe control units and function switch\nunit. Characters, numerals, and symbols may be\nentered on the display monitor in either a typewriter\nmode (for straight copy work) or in a random mode\n(as in labeling pictorial displays). The strobes are used\nto position characters in the random mode and to\ndraw lines by means of coordinates supplied by the\n3 monitors. All information is routed to the computer,\nwhich processes it and transfers it to the display sys-\ntem. Following display, the data is again routed to\nthe computer where it is transferred to either paper\ntape or magnetic tape or both.",
+          "clean_text": "output. Input and control equipment includes alpha-\nmeric and strobe control units and function switch unit. Characters, numerals, and symbols may be entered on the display monitor in either a typewriter mode (for straight copy work) or in a random mode (as in labeling pictorial displays). The strobes are used to position characters in the random mode and to draw lines by means of coordinates supplied by the 3 monitors. All information is routed to the computer, which processes it and transfers it to the display sys-\ntem. Following display, the data is again routed to the computer where it is transferred to either paper tape or magnetic tape or both.",
+          "lines": [
+            {
+              "text": "output. Input and control equipment includes alpha-",
+              "bbox": [
+                34.1,
+                38.97,
+                262.33,
+                48.97
+              ]
+            },
+            {
+              "text": "meric and strobe control units and function switch",
+              "bbox": [
+                34.3,
+                50.52,
+                261.22,
+                60.52
+              ]
+            },
+            {
+              "text": "unit. Characters, numerals, and symbols may be",
+              "bbox": [
+                34.3,
+                62.72,
+                260.77,
+                72.72
+              ]
+            },
+            {
+              "text": "entered on the display monitor in either a typewriter",
+              "bbox": [
+                33.85,
+                74.47,
+                260.9,
+                84.47
+              ]
+            },
+            {
+              "text": "mode (for straight copy work) or in a random mode",
+              "bbox": [
+                34.3,
+                86.47,
+                261.29,
+                96.47
+              ]
+            },
+            {
+              "text": "(as in labeling pictorial displays). The strobes are used",
+              "bbox": [
+                34.1,
+                98.72,
+                260.84,
+                108.72
+              ]
+            },
+            {
+              "text": "to position characters in the random mode and to",
+              "bbox": [
+                34.1,
+                110.72,
+                258.96,
+                120.72
+              ]
+            },
+            {
+              "text": "draw lines by means of coordinates supplied by the",
+              "bbox": [
+                34.3,
+                122.72,
+                261.82,
+                132.72
+              ]
+            },
+            {
+              "text": "3 monitors. All information is routed to the computer,",
+              "bbox": [
+                34.55,
+                134.97,
+                260.88,
+                144.97
+              ]
+            },
+            {
+              "text": "which processes it and transfers it to the display sys-",
+              "bbox": [
+                34.3,
+                146.72,
+                263.47,
+                156.72
+              ]
+            },
+            {
+              "text": "tem. Following display, the data is again routed to",
+              "bbox": [
+                34.3,
+                158.72,
+                260.92,
+                168.72
+              ]
+            },
+            {
+              "text": "the computer where it is transferred to either paper",
+              "bbox": [
+                34.3,
+                170.72,
+                259.32,
+                180.72
+              ]
+            },
+            {
+              "text": "tape or magnetic tape or both.",
+              "bbox": [
+                34.3,
+                183.47,
+                160.89,
+                193.47
+              ]
+            }
+          ],
+          "id": "b0001",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "note",
+          "bbox": [
+            285.85,
+            37.32,
+            310.1,
+            47.32
+          ],
+          "raw_text": "Note:",
+          "clean_text": "Note:",
+          "lines": [
+            {
+              "text": "Note:",
+              "bbox": [
+                285.85,
+                37.32,
+                310.1,
+                47.32
+              ]
+            }
+          ],
+          "id": "b0002",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            285.35,
+            49.52,
+            515.58,
+            71.52
+          ],
+          "raw_text": "Inquiries concerning this innovation may be di-\nrected to:",
+          "clean_text": "Inquiries concerning this innovation may be di-\nrected to:",
+          "lines": [
+            {
+              "text": "Inquiries concerning this innovation may be di-",
+              "bbox": [
+                295.2,
+                49.52,
+                515.58,
+                59.52
+              ]
+            },
+            {
+              "text": "rected to:",
+              "bbox": [
+                285.35,
+                61.52,
+                323.21,
+                71.52
+              ]
+            }
+          ],
+          "id": "b0003",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            334.55,
+            73.27,
+            461.46,
+            119.52
+          ],
+          "raw_text": "Technology Utilization Officer\nManned Spacecraft Center\nHouston, Texas 77058\nReference: B68-10155",
+          "clean_text": "Technology Utilization Officer Manned Spacecraft Center Houston, Texas 77058 Reference: B68-10155",
+          "lines": [
+            {
+              "text": "Technology Utilization Officer",
+              "bbox": [
+                334.55,
+                73.27,
+                461.46,
+                83.27
+              ]
+            },
+            {
+              "text": "Manned Spacecraft Center",
+              "bbox": [
+                335.05,
+                85.52,
+                443.81,
+                95.52
+              ]
+            },
+            {
+              "text": "Houston, Texas 77058",
+              "bbox": [
+                335.05,
+                97.27,
+                425.32,
+                107.27
+              ]
+            },
+            {
+              "text": "Reference: B68-10155",
+              "bbox": [
+                335.05,
+                109.52,
+                424.95,
+                119.52
+              ]
+            }
+          ],
+          "id": "b0004",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            288.0,
+            135.72,
+            353.63,
+            145.72
+          ],
+          "raw_text": "Patent status:",
+          "clean_text": "Patent status:",
+          "lines": [
+            {
+              "text": "Patent status:",
+              "bbox": [
+                288.0,
+                135.72,
+                353.63,
+                145.72
+              ]
+            }
+          ],
+          "id": "b0005",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            290.4,
+            147.67,
+            473.82,
+            157.67
+          ],
+          "raw_text": "No patent action is contemplated by NASA.",
+          "clean_text": "No patent action is contemplated by NASA.",
+          "lines": [
+            {
+              "text": "No patent action is contemplated by NASA.",
+              "bbox": [
+                290.4,
+                147.67,
+                473.82,
+                157.67
+              ]
+            }
+          ],
+          "id": "b0006",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            310.3,
+            159.47,
+            514.75,
+            169.47
+          ],
+          "raw_text": "Source: Robert L. Hodgkins and Don R. Osgood",
+          "clean_text": "Source: Robert L. Hodgkins and Don R. Osgood",
+          "lines": [
+            {
+              "text": "Source: Robert L. Hodgkins and Don R. Osgood",
+              "bbox": [
+                310.3,
+                159.47,
+                514.75,
+                169.47
+              ]
+            }
+          ],
+          "id": "b0007",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            462.25,
+            171.42,
+            518.73,
+            181.42
+          ],
+          "raw_text": "(M SC- l 1594)",
+          "clean_text": "(M SC- l 1594)",
+          "lines": [
+            {
+              "text": "(M SC- l 1594)",
+              "bbox": [
+                462.25,
+                171.42,
+                518.73,
+                181.42
+              ]
+            }
+          ],
+          "id": "b0008",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            542.9,
+            373.77,
+            561.75,
+            383.77
+          ],
+          "raw_text": ".,",
+          "clean_text": ".,",
+          "lines": [
+            {
+              "text": ".,",
+              "bbox": [
+                542.9,
+                373.77,
+                561.75,
+                383.77
+              ]
+            }
+          ],
+          "id": "b0009",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            39.1,
+            703.02,
+            98.02,
+            713.02
+          ],
+          "raw_text": "Brief 68-10155",
+          "clean_text": "Brief 68-10155",
+          "lines": [
+            {
+              "text": "Brief 68-10155",
+              "bbox": [
+                39.1,
+                703.02,
+                98.02,
+                713.02
+              ]
+            }
+          ],
+          "id": "b0010",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            474.25,
+            662.42,
+            555.48,
+            711.12
+          ],
+          "raw_text": "0\nCategory 01",
+          "clean_text": "0 Category 01",
+          "lines": [
+            {
+              "text": "0",
+              "bbox": [
+                542.9,
+                662.42,
+                555.48,
+                701.42
+              ]
+            },
+            {
+              "text": "Category 01",
+              "bbox": [
+                474.25,
+                701.12,
+                522.92,
+                711.12
+              ]
+            }
+          ],
+          "id": "b0011",
+          "source": "native_pdf_text"
+        }
+      ],
+      "layout": {
+        "columns": 2,
+        "column_boundary_x": 274.08,
+        "table_candidates": 0,
+        "line_end_hyphens": true
+      },
+      "error_code": null,
+      "error": null
+    }
+  ],
+  "worker_diagnostics": []
+}

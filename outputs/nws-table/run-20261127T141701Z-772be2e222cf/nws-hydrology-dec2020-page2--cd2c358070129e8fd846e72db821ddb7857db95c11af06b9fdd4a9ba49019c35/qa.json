@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "file_id": "nws-hydrology-dec2020-page2--cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35",
+  "source_name": "nws-hydrology-dec2020-page2.pdf",
+  "source_path_at_run": "data/sources/nws-hydrology-dec2020-page2.pdf",
+  "sha256": "cd2c358070129e8fd846e72db821ddb7857db95c11af06b9fdd4a9ba49019c35",
+  "source_bytes": 110162,
+  "status": "review",
+  "error": null,
+  "page_count": 1,
+  "selected_pages": [
+    1
+  ],
+  "selection_is_partial": false,
+  "unselected_pages": [],
+  "coordinate_system": "PDF page points; origin top-left, x right, y down; approximate OCR boxes",
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "native_raw_text": "most of the month between the 10th and 25th percentile (below normal) for this time of\nyear.\nFlood Stage Report\nNo forecast points exceeded flood stage during the month. Thus, the NWS Form E-3\n“Flood Stage Report” was not issued.\nRiver Conditions\nThe end of December percentage of normal flow for selected rivers is listed below:\nLocation River % of Normal\nScottville Pere Marquette 103\nWhitehall White 94\nEvart Muskegon 94\nMt. Pleasant Chippewa 115\nLansing Grand 81\nGrand Rapids Grand 94\nEast Lansing Red Cedar 84\nHastings Thornapple 107\nBattle Creek Battle Creek 112\nBattle Creek Kalamazoo 89\nGeneral Hydrologic Information\nDecember precipitation amounts for Grand Rapids, Lansing, and Muskegon, Michigan,\nwere 2.81, 2.08, and 2.45 inches, respectively (Figure 1). Monthly departures were\n+0.31, +0.21, and -0.10 inches, respectively. Yearly departures were -0.83, +4.44 and\n+2.81 inches for Grand Rapids, Lansing and Muskegon respectively. Percent of mean\nprecipitation for December 2020 is shown in Figure 2.\nTemperatures for the month of December at Grand Rapids, Lansing and Muskegon\nwere well above normal. The monthly average temperature departures for these sites\nwere +3.2, +3.4, and +3.1 degrees Fahrenheit, respectively.",
+      "native_quality": {
+        "usable": true,
+        "alphanumeric_characters": 987,
+        "geometric_words": 189,
+        "printable_ratio": 1.0,
+        "isolated_single_letter_ratio": 0.0061,
+        "decision": "usable native layer"
+      },
+      "image_count": 0,
+      "image_bboxes": [],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 10,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "vector_graphics_not_reproduced",
+        "visual_content_not_reproduced",
+        "table_candidates_require_review"
+      ],
+      "native_error": null,
+      "ocr": null,
+      "status": "review",
+      "route": "native",
+      "raw_text": "most of the month between the 10th and 25th percentile (below normal) for this time of\nyear.\nFlood Stage Report\nNo forecast points exceeded flood stage during the month. Thus, the NWS Form E-3\n“Flood Stage Report” was not issued.\nRiver Conditions\nThe end of December percentage of normal flow for selected rivers is listed below:\nLocation River % of Normal\nScottville Pere Marquette 103\nWhitehall White 94\nEvart Muskegon 94\nMt. Pleasant Chippewa 115\nLansing Grand 81\nGrand Rapids Grand 94\nEast Lansing Red Cedar 84\nHastings Thornapple 107\nBattle Creek Battle Creek 112\nBattle Creek Kalamazoo 89\nGeneral Hydrologic Information\nDecember precipitation amounts for Grand Rapids, Lansing, and Muskegon, Michigan,\nwere 2.81, 2.08, and 2.45 inches, respectively (Figure 1). Monthly departures were\n+0.31, +0.21, and -0.10 inches, respectively. Yearly departures were -0.83, +4.44 and\n+2.81 inches for Grand Rapids, Lansing and Muskegon respectively. Percent of mean\nprecipitation for December 2020 is shown in Figure 2.\nTemperatures for the month of December at Grand Rapids, Lansing and Muskegon\nwere well above normal. The monthly average temperature departures for these sites\nwere +3.2, +3.4, and +3.1 degrees Fahrenheit, respectively.",
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            72.02,
+            73.66,
+            530.14,
+            101.5
+          ],
+          "raw_text": "most of the month between the 10th and 25th percentile (below normal) for this time of\nyear.",
+          "clean_text": "most of the month between the 10th and 25th percentile (below normal) for this time of year.",
+          "lines": [
+            {
+              "text": "most of the month between the 10th and 25th percentile (below normal) for this time of",
+              "bbox": [
+                72.02,
+                73.66,
+                530.14,
+                85.66
+              ]
+            },
+            {
+              "text": "year.",
+              "bbox": [
+                72.02,
+                89.5,
+                98.65,
+                101.5
+              ]
+            }
+          ],
+          "id": "b0001",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            72.02,
+            121.3,
+            182.8,
+            133.3
+          ],
+          "raw_text": "Flood Stage Report",
+          "clean_text": "Flood Stage Report",
+          "lines": [
+            {
+              "text": "Flood Stage Report",
+              "bbox": [
+                72.02,
+                121.3,
+                182.8,
+                133.3
+              ]
+            }
+          ],
+          "id": "b0002",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            72.02,
+            137.14,
+            521.09,
+            165.02
+          ],
+          "raw_text": "No forecast points exceeded flood stage during the month. Thus, the NWS Form E-3\n“Flood Stage Report” was not issued.",
+          "clean_text": "No forecast points exceeded flood stage during the month. Thus, the NWS Form E-3 “Flood Stage Report” was not issued.",
+          "lines": [
+            {
+              "text": "No forecast points exceeded flood stage during the month. Thus, the NWS Form E-3",
+              "bbox": [
+                72.02,
+                137.14,
+                521.09,
+                149.14
+              ]
+            },
+            {
+              "text": "“Flood Stage Report” was not issued.",
+              "bbox": [
+                72.02,
+                153.02,
+                270.1,
+                165.02
+              ]
+            }
+          ],
+          "id": "b0003",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            72.02,
+            184.78,
+            167.99,
+            196.78
+          ],
+          "raw_text": "River Conditions",
+          "clean_text": "River Conditions",
+          "lines": [
+            {
+              "text": "River Conditions",
+              "bbox": [
+                72.02,
+                184.78,
+                167.99,
+                196.78
+              ]
+            }
+          ],
+          "id": "b0004",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            72.02,
+            200.62,
+            508.56,
+            212.62
+          ],
+          "raw_text": "The end of December percentage of normal flow for selected rivers is listed below:",
+          "clean_text": "The end of December percentage of normal flow for selected rivers is listed below:",
+          "lines": [
+            {
+              "text": "The end of December percentage of normal flow for selected rivers is listed below:",
+              "bbox": [
+                72.02,
+                200.62,
+                508.56,
+                212.62
+              ]
+            }
+          ],
+          "id": "b0005",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "table",
+          "bbox": [
+            73.46,
+            233.65,
+            451.59,
+            411.63
+          ],
+          "clean_text": "Location\tRiver\t% of Normal\nScottville\tPere Marquette\t103\nWhitehall\tWhite\t94\nEvart\tMuskegon\t94\nMt. Pleasant\tChippewa\t115\nLansing\tGrand\t81\nGrand Rapids\tGrand\t94\nEast Lansing\tRed Cedar\t84\nHastings\tThornapple\t107\nBattle Creek\tBattle Creek\t112\nBattle Creek\tKalamazoo\t89",
+          "raw_text": "Location\tRiver\t% of Normal\nScottville\tPere Marquette\t103\nWhitehall\tWhite\t94\nEvart\tMuskegon\t94\nMt. Pleasant\tChippewa\t115\nLansing\tGrand\t81\nGrand Rapids\tGrand\t94\nEast Lansing\tRed Cedar\t84\nHastings\tThornapple\t107\nBattle Creek\tBattle Creek\t112\nBattle Creek\tKalamazoo\t89",
+          "cells": [
+            [
+              {
+                "text": "Location",
+                "bbox": [
+                  73.46,
+                  233.65,
+                  118.85,
+                  245.65
+                ]
+              },
+              {
+                "text": "River",
+                "bbox": [
+                  229.49,
+                  233.65,
+                  257.35,
+                  245.65
+                ]
+              },
+              {
+                "text": "% of Normal",
+                "bbox": [
+                  385.51,
+                  233.65,
+                  451.59,
+                  245.65
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Scottville",
+                "bbox": [
+                  73.46,
+                  250.21,
+                  121.4,
+                  262.21
+                ]
+              },
+              {
+                "text": "Pere Marquette",
+                "bbox": [
+                  229.49,
+                  250.21,
+                  312.18,
+                  262.21
+                ]
+              },
+              {
+                "text": "103",
+                "bbox": [
+                  385.51,
+                  250.21,
+                  405.62,
+                  262.21
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Whitehall",
+                "bbox": [
+                  73.46,
+                  266.89,
+                  122.92,
+                  278.89
+                ]
+              },
+              {
+                "text": "White",
+                "bbox": [
+                  229.49,
+                  266.89,
+                  260.25,
+                  278.89
+                ]
+              },
+              {
+                "text": "94",
+                "bbox": [
+                  392.23,
+                  266.89,
+                  405.62,
+                  278.89
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Evart",
+                "bbox": [
+                  73.46,
+                  283.45,
+                  101.41,
+                  295.45
+                ]
+              },
+              {
+                "text": "Muskegon",
+                "bbox": [
+                  229.49,
+                  283.45,
+                  284.85,
+                  295.45
+                ]
+              },
+              {
+                "text": "94",
+                "bbox": [
+                  392.23,
+                  283.45,
+                  405.62,
+                  295.45
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Mt. Pleasant",
+                "bbox": [
+                  73.46,
+                  300.01,
+                  140.22,
+                  312.01
+                ]
+              },
+              {
+                "text": "Chippewa",
+                "bbox": [
+                  229.49,
+                  300.01,
+                  282.81,
+                  312.01
+                ]
+              },
+              {
+                "text": "115",
+                "bbox": [
+                  385.51,
+                  300.01,
+                  405.62,
+                  312.01
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Lansing",
+                "bbox": [
+                  73.46,
+                  316.69,
+                  115.6,
+                  328.69
+                ]
+              },
+              {
+                "text": "Grand",
+                "bbox": [
+                  229.49,
+                  316.69,
+                  262.91,
+                  328.69
+                ]
+              },
+              {
+                "text": "81",
+                "bbox": [
+                  392.23,
+                  316.69,
+                  405.62,
+                  328.69
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Grand Rapids",
+                "bbox": [
+                  73.46,
+                  333.25,
+                  147.56,
+                  345.25
+                ]
+              },
+              {
+                "text": "Grand",
+                "bbox": [
+                  229.49,
+                  333.25,
+                  262.91,
+                  345.25
+                ]
+              },
+              {
+                "text": "94",
+                "bbox": [
+                  392.23,
+                  333.25,
+                  405.62,
+                  345.25
+                ]
+              }
+            ],
+            [
+              {
+                "text": "East Lansing",
+                "bbox": [
+                  73.46,
+                  349.81,
+                  142.93,
+                  361.81
+                ]
+              },
+              {
+                "text": "Red Cedar",
+                "bbox": [
+                  229.49,
+                  349.81,
+                  287.57,
+                  361.81
+                ]
+              },
+              {
+                "text": "84",
+                "bbox": [
+                  392.23,
+                  349.81,
+                  405.62,
+                  361.81
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Hastings",
+                "bbox": [
+                  73.46,
+                  366.51,
+                  120.13,
+                  378.51
+                ]
+              },
+              {
+                "text": "Thornapple",
+                "bbox": [
+                  229.49,
+                  366.51,
+                  290.26,
+                  378.51
+                ]
+              },
+              {
+                "text": "107",
+                "bbox": [
+                  385.51,
+                  366.51,
+                  405.62,
+                  378.51
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Battle Creek",
+                "bbox": [
+                  73.46,
+                  383.07,
+                  139.52,
+                  395.07
+                ]
+              },
+              {
+                "text": "Battle Creek",
+                "bbox": [
+                  229.49,
+                  383.07,
+                  295.55,
+                  395.07
+                ]
+              },
+              {
+                "text": "112",
+                "bbox": [
+                  385.51,
+                  383.07,
+                  405.62,
+                  395.07
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Battle Creek",
+                "bbox": [
+                  73.46,
+                  399.63,
+                  139.52,
+                  411.63
+                ]
+              },
+              {
+                "text": "Kalamazoo",
+                "bbox": [
+                  229.49,
+                  399.63,
+                  289.5,
+                  411.63
+                ]
+              },
+              {
+                "text": "89",
+                "bbox": [
+                  392.23,
+                  399.63,
+                  405.62,
+                  411.63
+                ]
+              }
+            ]
+          ],
+          "detection": "aligned_numeric_rows_candidate",
+          "id": "b0006",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            72.02,
+            446.67,
+            251.98,
+            458.67
+          ],
+          "raw_text": "General Hydrologic Information",
+          "clean_text": "General Hydrologic Information",
+          "lines": [
+            {
+              "text": "General Hydrologic Information",
+              "bbox": [
+                72.02,
+                446.67,
+                251.98,
+                458.67
+              ]
+            }
+          ],
+          "id": "b0007",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            72.02,
+            462.63,
+            531.4,
+            538.14
+          ],
+          "raw_text": "December precipitation amounts for Grand Rapids, Lansing, and Muskegon, Michigan,\nwere 2.81, 2.08, and 2.45 inches, respectively (Figure 1). Monthly departures were\n+0.31, +0.21, and -0.10 inches, respectively. Yearly departures were -0.83, +4.44 and\n+2.81 inches for Grand Rapids, Lansing and Muskegon respectively. Percent of mean\nprecipitation for December 2020 is shown in Figure 2.",
+          "clean_text": "December precipitation amounts for Grand Rapids, Lansing, and Muskegon, Michigan, were 2.81, 2.08, and 2.45 inches, respectively (Figure 1). Monthly departures were +0.31, +0.21, and -0.10 inches, respectively. Yearly departures were -0.83, +4.44 and +2.81 inches for Grand Rapids, Lansing and Muskegon respectively. Percent of mean precipitation for December 2020 is shown in Figure 2.",
+          "lines": [
+            {
+              "text": "December precipitation amounts for Grand Rapids, Lansing, and Muskegon, Michigan,",
+              "bbox": [
+                72.02,
+                462.63,
+                531.4,
+                474.63
+              ]
+            },
+            {
+              "text": "were 2.81, 2.08, and 2.45 inches, respectively (Figure 1). Monthly departures were",
+              "bbox": [
+                72.02,
+                478.47,
+                513.26,
+                490.47
+              ]
+            },
+            {
+              "text": "+0.31, +0.21, and -0.10 inches, respectively. Yearly departures were -0.83, +4.44 and",
+              "bbox": [
+                72.02,
+                494.31,
+                530.09,
+                506.31
+              ]
+            },
+            {
+              "text": "+2.81 inches for Grand Rapids, Lansing and Muskegon respectively. Percent of mean",
+              "bbox": [
+                72.02,
+                510.18,
+                526.99,
+                522.18
+              ]
+            },
+            {
+              "text": "precipitation for December 2020 is shown in Figure 2.",
+              "bbox": [
+                72.02,
+                526.14,
+                356.09,
+                538.14
+              ]
+            }
+          ],
+          "id": "b0008",
+          "source": "native_pdf_text"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            72.02,
+            553.98,
+            524.36,
+            597.66
+          ],
+          "raw_text": "Temperatures for the month of December at Grand Rapids, Lansing and Muskegon\nwere well above normal. The monthly average temperature departures for these sites\nwere +3.2, +3.4, and +3.1 degrees Fahrenheit, respectively.",
+          "clean_text": "Temperatures for the month of December at Grand Rapids, Lansing and Muskegon were well above normal. The monthly average temperature departures for these sites were +3.2, +3.4, and +3.1 degrees Fahrenheit, respectively.",
+          "lines": [
+            {
+              "text": "Temperatures for the month of December at Grand Rapids, Lansing and Muskegon",
+              "bbox": [
+                72.02,
+                553.98,
+                514.09,
+                565.98
+              ]
+            },
+            {
+              "text": "were well above normal. The monthly average temperature departures for these sites",
+              "bbox": [
+                72.02,
+                569.82,
+                524.36,
+                581.82
+              ]
+            },
+            {
+              "text": "were +3.2, +3.4, and +3.1 degrees Fahrenheit, respectively.",
+              "bbox": [
+                72.02,
+                585.66,
+                389.52,
+                597.66
+              ]
+            }
+          ],
+          "id": "b0009",
+          "source": "native_pdf_text"
+        }
+      ],
+      "layout": {
+        "columns": 1,
+        "column_boundary_x": null,
+        "table_candidates": 1,
+        "line_end_hyphens": false
+      },
+      "error_code": null,
+      "error": null
+    }
+  ],
+  "worker_diagnostics": []
+}

@@ -1,0 +1,4 @@
+PROCESS nara-ford-apollo-soyuz-7347331.pdf: 1/1 page(s)
+  p1: ocr / review
+RUN: /home/user/r04-pdf-ocr-to-docx/outputs/ford-forced-ocr/run-20261127T141701Z-6b1fe9c1b140
+STATUS: review (human review is always required)

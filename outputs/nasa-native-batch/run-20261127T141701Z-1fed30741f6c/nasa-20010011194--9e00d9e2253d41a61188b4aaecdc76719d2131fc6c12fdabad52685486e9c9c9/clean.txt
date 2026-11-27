@@ -1,0 +1,518 @@
+[SOURCE PAGE 1 | review | native]
+[p1:b0001] APPENDIX F-2
+
+[p1:b0002] THE WHITE HOUSE
+
+[p1:b0003] National Science and Technology Council
+
+[p1:b0004] September 19, 1996
+
+[p1:b0005] FACT SHEET
+
+[p1:b0006] NATIONAL
+
+[p1:b0007] SPACE POLICY
+
+[p1:b0008] Introduction
+
+[p1:b0009] (1) For over three decades, the United States has led the world in the exploration and use of outer space. Our
+
+[p1:b0010] achievements in space have inspired a generation of Americans and people throughout the world. We will main-
+tain this leadership role by supporting a strong, stable, and balanced national space program that serves our goals in national security, foreign policy, economic growth, environmental stewardship, and scientific and technical excellence. Access to and use of space are central for preserving peace and protecting U.S. national security as well as civil and commercial interests. The United States will pursue greater levels of partnership and coopera-
+tion in national and international space activities and work with other nations to ensure the continued exploration and use of outer space for peaceful purposes.
+
+[p1:b0011] (2) The goals of the U.S. space program are to:
+
+[p1:b0012] (a) Enhance knowledge of the Earth, the solar system, and the universe through human and robotic exploration;
+
+[p1:b0013] (b) Strengthen and maintain the national security of the United States;
+
+[p1:b0014] (c) Enhance the economic competitiveness and scientific and technical capabilities of the United States;
+
+[p1:b0015] (d) Encourage State, local, and private sector investment in, and use of, space technologies;
+
+[p1:b0016] (e) Promote international cooperation to further U.S. domestic, national security, and foreign policies.
+
+[p1:b0017] (3) The United States is committed to the exploration and use of outer space by all nations for peaceful purposes
+
+[p1:b0018] and for the benefit of all humanity. "Peaceful purposes" allow defense and intelligence-related activities in pur-
+suit of national security and other goals. The United States rejects any claims to sovereignty by any nation over outer space or celestial bodies, or any portion thereof, and rejects any limitations on the fundamental right of sovereign nations to acquire data from space. The United States considers the space systems of any nation to be national property with the right of passage through and operations in space without interference. Purposeful interference with space systems shall be viewed as an infringement on sovereign rights.
+
+[p1:b0019] (4) The U.S. Government will maintain and coordinate separate national security and civil space systems where dif-
+
+[p1:b0020] fering needs dictate. All actions undertaken by agencies and departments in implementing the national space policy shall be consistent with U.S. law, regulations, national security requirements, foreign policy, international obligations, and nonproliferation policy.
+
+[SOURCE PAGE 2 | review | native]
+[p2:b0001] (5) The National Science and Technology Council (NSTC) is the principal forum for resolving issues related to
+
+[p2:b0002] national space policy. As appropriate, the NSTC and NSC will co-chair policy processes. This policy will be implemented within the overall resource and policy guidance provided by the President.
+
+[p2:b0003] Civil Space Guidelines
+
+[p2:b0004] (1) The National Aeronautics and Space Administration is the lead agency for research and development in civil
+
+[p2:b0005] space activities.
+
+[p2:b0006] (2) NASA, in coordination with other departments and agencies as appropriate, will focus its research and devel-
+
+[p2:b0007] opment efforts in: space science to enhance knowledge of the solar system, the universe, and fundamental natural and physical sciences; Earth observation to better understand global change and the effect of natural and human influences on the environment; human space flight to conduct scientific, commercial, and exploration activities; and space technologies and applications to develop new technologies in support of U.S. Government needs and our economic competitiveness.
+
+[p2:b0008] (3) To enable these activities, NASA will:
+
+[p2:b0009] (a) Develop and operate the International Space Station to support activities requiring the unique attributes of
+
+[p2:b0010] humans in space and establish a permanent human presence in Earth orbit. The International Space Station will support future decisions on the feasibility and desirability of conducting further human exploration activities.
+
+[p2:b0011] (b) Work with the private sector to develop flight demonstrators that will support a decision by the end of the
+
+[p2:b0012] decade on development of a next-generation reusable launch system.
+
+[p2:b0013] (c) Continue a strong commitment to space science and Earth science programs. NASA will undertake:
+
+[p2:b0014] (i) a sustained program to support a robotic presence on the surface of Mars by the year 2000 for the pur-
+
+[p2:b0015] poses of scientific research, exploration, and technology development; (ii) a long-term program, using innovative new technologies, to obtain in-situ measurements and sample returns from the celestial bodies in the solar system;. (iii) a long-term program to identify and characterize planetary bodies in orbit around other stars; (iv) a program of long-term observation, research, and analysis of the Earth's land, oceans, atmosphere, and their interactions, including continual measurements from the Earth Observing System by 1998.
+
+[p2:b0016] (d) In carrying out these activities, NASA will develop new and innovative space technologies and smaller,
+
+[p2:b0017] more capable spacecraft to improve the performance and lower the cost of future space missions.
+
+[p2:b0018] (4) In the conduct of these research and development programs, NASA will:
+
+[p2:b0019] (a) Ensure safety on all space flight missions involving the Space Shuttle and the International Space Station.
+
+[p2:b0020] (b) Emphasize flight programs that reduce mission costs and development times by implementing innovative
+
+[p2:b0021] procurement practices, validating new technologies and promoting partnerships between government, industry, and academia.
+
+[p2:b0022] (c) Acquire spacecraft from the private sector unless, as determined by the NASA Administrator, development
+
+[p2:b0023] requires the unique technical capabilities of a NASA center.
+
+[p2:b0024] (d) Make use of relevant private sector remote sensing capabilities, data, and information products and estab-
+
+[p2:b0025] lish a demonstration program to purchase data products from the U.S. private sector.
+
+[p2:b0026] (e) Use competition and peer review to select scientific investigators.
+
+[p2:b0027] (f) Seek to privatize or commercialize its space communications operations no later than 2005.
+
+[SOURCE PAGE 3 | review | native]
+[p3:b0001] (g) Examine, with DoD, NOAA, and other appropriate Federal agencies, the feasibility of consolidating ground
+
+[p3:b0002] facilities and data communications systems that cannot otherwise be provided by the private sector.
+
+[p3:b0003] (5) The Department of Commerce (DoC), through the National Oceanic and Atmospheric Administration
+
+[p3:b0004] (NOAA), has the lead responsibility for managing Federal space-based civil operational Earth observations nec-
+essary to meet civil requirements. In this role, DoC, in coordination with other appropriate agencies, will:
+
+[p3:b0005] (a) acquire data, conduct research and analyses, and make required predictions about the Earth's environment;
+
+[p3:b0006] (b) consolidate operational U.S. Government civil requirements for data products, and define and operate Earth
+
+[p3:b0007] observation systems in support of operational monitoring needs; and
+
+[p3:b0008] (c) in accordance with current policy and Public Law 102-555, provide for the regulation and licensing of the
+
+[p3:b0009] operation of private sector remote sensing systems.
+
+[p3:b0010] (6) The Department of the Interior, through the U.S. Geological Survey (USGS), will maintain a national archive
+
+[p3:b0011] of land remote sensing data and other surface data as appropriate, making such data available to the U.S. Government and other users.
+
+[p3:b0012] (7) The Department of Energy will maintain the necessary capability to support civil space missions, including
+
+[p3:b0013] research on space energy technologies and space radiation effects and safety.
+
+[p3:b0014] National Security Space Guidelines
+
+[p3:b0015] (1) The United States will conduct those space activities necessary for national security. These activities will be
+
+[p3:b0016] overseen by the Secretary of Defense and the Director of Central Intelligence (DCI) consistent with their respec-
+tive responsibilities as set forth in the National Security Act of 1947, as amended, other applicable law, and Executive Order 12333. Other departments and agencies will assist as appropriate.
+
+[p3:b0017] (2) Improving our ability to support military operations worldwide, monitor and respond to strategic military threats,
+
+[p3:b0018] and monitor arms control and nonproliferation agreements and activities are key priorities for national security space activities. The Secretary of Defense and the DCI shall ensure that defense and intelligence space activities are closely coordinated and that space architectures are integrated to the maximum extent feasible, and will con-
+tinue to modernize and improve their respective activities to collect against, and respond to, changing threats, environments, and adversaries.
+
+[p3:b0019] (3) National security space activities shall contribute to U.S. national security by:
+
+[p3:b0020] (a) providing support for the United States' inherent right of self-defense and our defense commitments to allies
+
+[p3:b0021] and friends;
+
+[p3:b0022] (b) deterring, warning, and, if necessary, defending against enemy attack;
+
+[p3:b0023] (c) assuring that hostile forces cannot prevent our own use of space;
+
+[p3:b0024] (d) countering, if necessary, space systems and services used for hostile purposes;
+
+[p3:b0025] (e) enhancing operations of U.S. and allied forces;
+
+[p3:b0026] (f) ensuring our ability to conduct military and intelligence space-related activities;
+
+[p3:b0027] (g) satisfying military and intelligence requirements during peace and crisis as well as through all levels of conflict;
+
+[p3:b0028] (h) supporting the activities of national policy makers, the intelligence community, the National Command
+
+[p3:b0029] Authorities, combatant commanders and the military services, other Federal officials, and continuity of Government operations.
+
+[SOURCE PAGE 4 | review | native]
+[p4:b0001] (4)
+
+[p4:b0002] Critical capabilities necessary for executing space missions must be assured. This requirement will be considered and implemented at all stages of architecture and system planning, development, acquisition, operation, and support.
+
+[p4:b0003] (5) The Department of Energy, in coordination with DoD, ACDA, and the DCI will carry out research on and devel-
+
+[p4:b0004] opment of technologies needed to effectively verify international agreements to control special nuclear materials and nuclear weapons.
+
+[p4:b0005] (6) Defense Space Sector Guidelines:
+
+[p4:b0006] (a) DoD shall maintain the capability to execute the mission areas of space support, force enhancement, space
+
+[p4:b0007] control, and force application.
+
+[p4:b0008] (b) In accordance with Executive Orders and applicable directives, DoD shall protect critical space-related
+
+[p4:b0009] technologies and mission aspects.
+
+[p4:b0010] (c) DoD, as launch agent for both the defense and intelligence sectors, will maintain the capability to evolve
+
+[p4:b0011] and support those space transportation systems, infrastructure, and support activities necessary to meet national security requirements. DoD will be the lead agency for improvement and evolution of the current expendable launch vehicle fleet, including appropriate technology development.
+
+[p4:b0012] (d) DoD will pursue integrated satellite control and continue to enhance the robustness of its satellite control
+
+[p4:b0013] capability. DoD will coordinate with other departments and agencies, as appropriate, to foster the integra-
+tion and interoperability of satellite control for all governmental space activities.
+
+[p4:b0014] (e) The Secretary of Defense will establish DoD's specific requirements for military and national-level intelli-
+
+[p4:b0015] gence information.
+
+[p4:b0016] (f) The Secretary of Defense, in concert with the DCI, and for the purpose of supporting operational military
+
+[p4:b0017] forces, may propose modifications or augmentations to intelligence space systems as necessary. DoD may develop and operate space systems to support military operations in the event that intelligence space sys-
+tems cannot provide the necessary intelligence support to DoD.
+
+[p4:b0018] (g) Consistent with treaty obligations, the United States will develop, operate, and maintain space control
+
+[p4:b0019] capabilities to ensure freedom of action in space and, if directed, deny such freedom of action to adversaries. These capabilities may also be enhanced by diplomatic, legal, or military measures to preclude an adversary's hostile use of space systems and services. The United States will maintain and modernize space surveillance and associated battle management command, control, communications, computers, and intelligence to effectively detect, track, categorize, monitor, and characterize threats to U.S. and friendly space systems and contribute to the protection of U.S. military activities.
+
+[p4:b0020] (h) The United States will pursue a ballistic missile defense program to provide for: enhanced theater missile
+
+[p4:b0021] defense capability later this decade; a national missile defense deployment readiness program as a hedge against the emergence of a long-range ballistic missile threat to the United States; and an advanced tech-
+nology program to provide options for improvements to planned and deployed defenses.
+
+[p4:b0022] (7) Intelligence Space Sector Guidelines:
+
+[p4:b0023] (a) The DCI shall ensure that the intelligence space sector provides timely information and data to support for-
+
+[p4:b0024] eign, defense, and economic policies, military operations, diplomatic activities, indications and warning, crisis management, and treaty verification, and that the sector performs research and development related to these functions.
+
+[p4:b0025] (b) The DCI shall continue to develop and apply advanced technologies that respond to changes in the threat
+
+[p4:b0026] environment and support national intelligence priorities.
+
+[p4:b0027] (c) The DCI shall work closely with the Secretary of Defense to improve the intelligence space sector's ability
+
+[p4:b0028] to support military operations worldwide.
+
+[SOURCE PAGE 5 | review | native]
+[p5:b0001] (d)
+
+[p5:b0002] The nature, the attributable collected information, and the operational details of intelligence space activi-
+ties will be classified. The DCI shall establish and implement policies to provide appropriate protection for such data, including provisions for the declassification and release of such information when the DCI deems that protection is no longer required.
+
+[p5:b0003] (e) Collected information that cannot be attributed to space systems will be classified according to its content.
+
+[p5:b0004] (f) These guidelines do not apply to imagery products, the protection of which is governed by Executive Order
+
+[p5:b0005] 12951.
+
+[p5:b0006] (g) Strict security procedures will be maintained to ensure that public discussion of satellite reconnaissance by
+
+[p5:b0007] Executive Branch personnel and contractors is consistent with DCI guidance. Executive Branch personnel and contractors should refrain from acknowledging or releasing information regarding satellite reconnais-
+sance until a security review has been made.
+
+[p5:b0008] (h) The following facts are UNCLASSIFIED:
+
+[p5:b0009] (i) That the United States conducts satellite photoreconnaissance for peaceful purposes, including intel-
+
+[p5:b0010] ligence collection and monitoring arms control agreements.
+
+[p5:b0011] (ii) That satellite photoreconnaissance includes a near real-time capability and is used to provide defense-
+
+[p5:b0012] related information for indications and warning, and the planning and conduct of military operations.
+
+[p5:b0013] (iii) That satellite photoreconnaissance is used in the collection of mapping, charting, and geodetic data
+
+[p5:b0014] and such data is provided to authorized Federal agencies.
+
+[p5:b0015] (iv) That satellite photoreconnaissance is used to collect mapping, charting, and geodetic data to develop
+
+[p5:b0016] global geodetic and cartographic materials to support defense and other mapping-related activities.
+
+[p5:b0017] (v) That satellite photoreconnaissance can be used to collect scientific and environmental data and data
+
+[p5:b0018] on natural or human-made disasters, and such data can be disseminated to authorized Federal agencies.
+
+[p5:b0019] (vi) That photoreconnaissance assets can be used to image the United States and its territories and pos-
+
+[p5:b0020] sessions.
+
+[p5:b0021] (vii) That the United States conducts overhead signals intelligence collection. (viii) That the United States conducts overhead measurement and signature intelligence collection. (ix) The existence of the National Reconnaissance Office and the identification and official titles of its
+
+[p5:b0022] senior officials. All other details, facts, and products of intelligence space activities are subject to appropriate classification and security controls as determined by the DCI.
+
+[p5:b0023] (x) Changes to the space intelligence security policy set forth in the national space policy can be autho-
+
+[p5:b0024] rized only by the President.
+
+[p5:b0025] Commercial Space Guidelines
+
+[p5:b0026] (1) The fundamental goal of U.S. commercial space policy is to support and enhance U.S. economic competitive-
+
+[p5:b0027] ness in space activities while protecting U.S. national security and foreign policy interests. Expanding U.S. commercial space activities will generate economic benefits for the Nation and provide the U.S. Government with an increasing range of space goods and services.
+
+[p5:b0028] (2) U.S. Government agencies shall purchase commercially available space goods and services to the fullest extent
+
+[p5:b0029] feasible and shall not conduct activities with commercial applications that preclude or deter commercial space activities except for reasons of national security or public safety. A space good or service is "commercially avail-
+able" if it is currently offered commercially, or if it could be supplied commercially in response to a Government service procurement request. "Feasible" means that such goods or services meet mission requirements in a cost-
+effective manner.
+
+[SOURCE PAGE 6 | review | native]
+[p6:b0001] (3) The United States will pursue its commercial space objectives without the use of direct Federal subsidies.
+
+[p6:b0002] Commercial sector space activities shall be supervised or regulated only to the extent required by law, national security, international obligations, and public safety.
+
+[p6:b0003] (4) To stimulate private sector investment, ownership, and operation of space assets, the U.S. Government will facil-
+
+[p6:b0004] itate stable and predictable U.S. commercial sector access to appropriate U.S. Government space-related hardware, facilities, and data. The U.S. Government reserves the right to use such hardware, facilities, and data on a priority basis to meet national security and critical civil sector requirements. Government space sectors shall:
+
+[p6:b0005] (a) Enter into appropriate cooperative agreements to encourage and advance private sector basic research,
+
+[p6:b0006] development, and operations while protecting the commercial value of the intellectual property developed.
+
+[p6:b0007] (b) Identify, and propose appropriate amendments to or the elimination of, applicable portions of U.S. laws and
+
+[p6:b0008] regulations that unnecessarily impede commercial space sector activities.
+
+[p6:b0009] (c) Consistent with national security, provide for the timely transfer of Government-developed space technol-
+
+[p6:b0010] ogy to the private sector in such a manner as to protect its commercial value, including retention of technical data rights by the private sector.
+
+[p6:b0011] (d) To the extent feasible, pursue innovative methods for procurement of space products and services.
+
+[p6:b0012] (5) Free and fair trade in commercial space launch services is a goal of the United States. In support of this goal, the
+
+[p6:b0013] United States will implement, at the expiration of current space launch agreements, a strategy for transitioning from negotiated trade in launch services toward a trade environment characterized by the free and open inter-
+action of market economies. The U.S. Trade Representative, in coordination with the Office of Science and Technology Policy and the National Economic Council, will develop a strategy to guide this implementation.
+
+[p6:b0014] (6) Consistent with Executive Order 12046 and applicable statutes, U.S. Government agencies and departments will
+
+[p6:b0015] ensure that U.S. Government telecommunications policies support a competitive international environment for space-based telecommunications.
+
+[p6:b0016] Intersector Guidelines
+
+[p6:b0017] The following paragraphs identify priority intersector guidance to support major U.S. space policy objectives.
+
+[p6:b0018] (1) International Cooperation
+
+[p6:b0019] The United States will pursue and conduct international cooperative space-related activities that achieve sci-
+entific, foreign policy, economic, or national security benefits for the Nation. International agreements related to space activities shall be subject to normal interagency coordination procedures, consistent with applicable laws and regulations. U.S. cooperation in international civil space activities will:
+
+[p6:b0020] (a) Promote equitable cost-sharing and yield benefits to the United States by increasing access to foreign sci-
+
+[p6:b0021] entific and technological data and expertise and foreign research and development facilities;
+
+[p6:b0022] (b) Enhance relations with U.S. allies and Russia while supporting initiatives with other states of the former
+
+[p6:b0023] Soviet Union and emerging spacefaring nations;
+
+[p6:b0024] (c) Support U.S. technology transfer and nonproliferation objectives;
+
+[p6:b0025] (d) Create new opportunities for U.S. commercial space activities; and
+
+[p6:b0026] (e) Protect the commercial value of intellectual property developed with Federal support and ensure that tech-
+
+[p6:b0027] nology transfers resulting from cooperation do not undermine U.S. competitiveness and national security.
+
+[SOURCE PAGE 7 | review | native]
+[p7:b0001] (6) In support of these objectives:
+
+[p7:b0002] (i) NASA and the Department of State will negotiate changes in the existing legal framework for
+
+[p7:b0003] International Space Station cooperation to include Russia in the program along with the United States, Europe, Japan, and Canada; and (ii) NASA, in coordination with concerned U.S. Government agencies, will explore with foreign space agencies and international organizations the possible adoption of international standards for the inter-
+operability of civil research spacecraft communication and control facilities.
+
+[p7:b0004] (2) Space Transportation
+
+[p7:b0005] (a) Assuring reliable and affordable access to space through U.S. space transportation capabilities is fundamen-
+
+[p7:b0006] tal to achieving national space policy goals. Therefore, the United States will:
+
+[p7:b0007] (i) Balance efforts to modernize existing space transportation capabilities with the need to invest in the
+
+[p7:b0008] development of improved future capabilities; (ii) Maintain a strong transportation capability and technology base to meet national needs for space trans-
+port of personnel and payloads; (iii) Promote reduction in the cost of current space transportation systems while improving their reliability, operability, responsiveness, and safety; (iv) Foster technology development and demonstration to support a future decision on the development of next-generation reusable space transportation systems that greatly reduce the cost of access to space;
+
+[p7:b0009] (v) Encourage, to the fullest extent feasible, the cost-effective use of commercially provided U.S. products
+
+[p7:b0010] and services that meet mission requirements; and (vi) Foster the international competitiveness of the U.S. commercial space transportation industry, actively considering commercial needs and factoring them into decisions on improvements to launch facilities and vehicles.
+
+[p7:b0011] (b) The Department of Transportation (DOT) is the lead agency within the Federal Government for regulatory
+
+[p7:b0012] guidance pertaining to commercial space transportation activities, as set forth in 49 U.S.C. 701, et seq., and Executive Order 12465. The U.S. Government encourages and will facilitate U.S. private sector and State and local government space launch and recovery activities.
+
+[p7:b0013] (c) All activities related to space transportation undertaken by U.S. agencies and departments will be consis-
+
+[p7:b0014] tent with PDD/NSTC-4.
+
+[p7:b0015] (3) Space-Based Earth Observation
+
+[p7:b0016] (a) The United States requires a continuing capability for space-based Earth observation to provide informa-
+
+[p7:b0017] tion useful for protecting public health, safety, and national security. Such a capability contributes to economic growth and stimulates educational, scientific, and technological advancement. The U.S. Government will:
+
+[p7:b0018] (i) Continue to develop and operate space-based Earth observing systems, including satellites, instruments,
+
+[p7:b0019] data management, and dissemination activities; (ii) Continue research and development of advanced space-based Earth observation technologies to improve the quality and reduce the costs of Earth observations; (iii) Support the development of U.S. commercial Earth observation capabilities by: -- pursuing technology development programs, including partnerships with industry; -- licensing the operation and, as appropriate, the export of private Earth observation systems and technologies, consistent with existing policy; -- providing U.S. Government civil data to commercial firms on a nondiscriminatory basis to foster the growth of the "value-added" data enhancement industry; and
+
+[SOURCE PAGE 8 | review | native]
+[p8:b0001] -- makinugsea,sappropriaotefr,elevanptrivatesectocrapabilitiedsa,taa,ndinformatiopnroducts
+
+[p8:b0002] inimplementitnhgispolicy.
+
+[p8:b0003] (iv)Producaendarchivleong-termenvironmendtaaltasets.
+
+[p8:b0004] (b) TheU.SG. overnmewnitllcontinuteouseEarthobservatisoynstemtoscollecetnvironmendtaaltaand
+
+[p8:b0005] providaellU.SG. overnmecnivtilenvironmendtaatlaanddataproducctsonsistewnitthOMBCirculaAr-
+
+[p8:b0006] 130a,pplicabsletatuteasndguidelinceosntaineindthisdirective.
+
+[p8:b0007] (c) TheU.S.Governmewnitllseemk utualblyeneficicaoloperatiwonithU.Sc.ommercaianldothenr ational
+
+[p8:b0008] andinternationEaal rthobservatisoynstedmevelopearnsdoperatotros:,
+
+[p8:b0009] (i) definaenintegrategdlobaolbservinstgrategfoyrcivilapplications;
+
+[p8:b0010] (ii) develoUp.S.Governmecnivt ilEarth-observsinysgteminscoordinatiownithothernationaalnd
+
+[p8:b0011] internationsaylstemtosensurteheefficienctollectioannddisseminatoiofnthewidesptossibsleetof
+
+[p8:b0012] environmenmtaelasurements;
+
+[p8:b0013] (iii) obtainEarthobservatidoantafromnon-U.Sso, urceasn,dseetkomakesuchdataavailabtloeusercson-
+
+[p8:b0014] sistenwtithOMBCirculaAr-130n, ationaslecuritryequiremenatns,dcommercsiaelctogruidance
+
+[p8:b0015] containeindthenationaslpacpeolicya;nd
+
+[p8:b0016] (iv)supporats,appropriatthee,publicn,ondiscriminadtoirreycrteadouotfdatafromFedercailvilsystems.
+
+[p8:b0017] (d) TheU.SG. overnmesnptacseectorwsillcoordinaatendw, herfeeasiblsee,etkoconsolidaEtaerthobserva-
+
+[p8:b0018] tionactivitietsoreducoeverlapinsdevelopmemnte,asuremeinnftosr,matiopnrocessinagn,darchiving
+
+[p8:b0019] wherceost-effectaivnedconsistewnitthU.Ss. pacgeoals.
+
+[p8:b0020] (i) In accordanwceithPDD/NSTC.D2o, C/NOAAD,oD,andNASAshalel stablisahsinglec,on-
+
+[p8:b0021] vergeNdationaPlolar-OrbitiEngnvironmenStaaltellitSeystemtosatisfcyivilandnationaslecurity
+
+[p8:b0022] requirements.
+
+[p8:b0023] (ii) NASA,DoC/NOAAD,oD,theintelligencceommunitayn,dDoEshalwl orktogethetor identify,
+
+[p8:b0024] develodpe,monstraatned,transitioandvancetedchnologtioeUs.SE. arthobservatisoantellitseystems.
+
+[p8:b0025] (iii) InaccordanwciethPDD/NSTCN.3A,SA,DoC/NOAAa,ndDoI/USGsShaldl eveloapndoperaaten
+
+[p8:b0026] ongoinpgrogramtomeasutrheeEarth'lsandsurfacferomspacaendensurtehecontinuitoyfthe
+
+[p8:b0027] Landsat-tydpaetaset.
+
+[p8:b0028] (iv)Consistewntithnationaslecurityth,eU.S.Governmesnptacseectorsshallcontinuetoidentify
+
+[p8:b0029] nationaslecuritpyroducatsndservicethsatcancontributteoglobaclhangreesearcahndcivilenvi-
+
+[p8:b0030] ronmentmalonitorinagn,dseetkomaketechnologpyro, ductasn,dserviceasvailabtloecivilagencies
+
+[p8:b0031] forsuchusesB.othunclassifiaendda, sappropriactlea,ssifieddatafromnationaslecuriptyrogramwsill
+
+[p8:b0032] beprovidetdhrougehstablishmedechanisms.
+
+[p8:b0033] (4) NonproliferatiEoxnp, ort
+
+[p8:b0034] Controls, and Technology Transfer
+
+[p8:b0035] (a) The MTCR Guidelines are not designed to impede national space programs or international cooperation in
+
+[p8:b0036] such programs as long as such programs could not contribute to delivery systems for weapons of mass destruc-
+tion. Consistent with U.S. nonproliferation policy, the United States will continue to oppose missile programs of proliferation concern, and will exercise particular restraint in missile-related cooperation. The United States will continue to retain a strong presumption of denial against exports of complete space launch vehicles or other MTCR Category I components.
+
+[p8:b0037] (b) The United States will maintain its general policy of not supporting the development or acquisition of
+
+[p8:b0038] space launch vehicle systems in non-MTCR states.
+
+[p8:b0039] (c) For MTCR countries, we will not encourage new space launch vehicle programs which raise questions from
+
+[p8:b0040] a proliferation and economic standpoint. The United States will, however, consider exports of MTCR-
+controlled items to MTCR countries. Additional safeguard measures could also be considered for such exports, where appropriate. Any exports would remain subject to the nontransfer provisions of the INF and START treaties.
+
+[SOURCE PAGE 9 | review | native]
+[p9:b0001] (d) TheUnitedStatewsillworktostemtheflowofadvancespdacteechnolotgoyunauthorizdeedstinations.
+
+[p9:b0002] Executivdeepartmeanntsdagenciwesillbefullyresponsifbolerprotectinaggainastdversteechnolotgryans-
+
+[p9:b0003] ferintheconducotftheirprograms.
+
+[p9:b0004] (e) In enteringintospace-relatteecdhnologdyevelopmeanntdtransfeargreemenwtisthothercountries,
+
+[p9:b0005] Executivdeepartmenatnsdagenciewsill takeintoconsideratiwohnethesruchcountriepsracticaend
+
+[p9:b0006] encourafgreeeandfairtradeincommercsiaplacaectivities.
+
+[p9:b0007] (5) Arms Control
+
+[p9:b0008] The United States will consider and, as appropriate, formulate policy positions on arms control and related mea-
+sures governing activities in space, and will conclude agreements on such measures only if they are equitable and effectively verifiable and enhance the security of the United States and our allies. The Arms Control and Disarmament Agency (ACDA) is the principal agency within the Federal Government for arms control matters. ACDA, in coordination with DoD, the DCI, State, DoE, and other appropriate Federal agencies, will identify arms control issues and opportunities related to space activities and examine concepts for measures that support national security objectives.
+
+[p9:b0009] (6) Space Nuclear Power
+
+[p9:b0010] The Department of Energy will maintain the necessary capability to support space missions which may require the use of space nuclear power systems. U.S. Government agency proposals for international cooperation involv-
+ing space nuclear power systems are subject to normal interagency review procedures. Space nuclear reactors will not be used in Earth orbit without specific approval by the President or his designee. Such requests for approval will take into account public safety, economic considerations, international treaty obligations, and U.S. national security and foreign policy interests. The Office of Science and Technology Policy, in coordination with the NSC staff, will examine the existing approval process, including measures to address possible commercial use of space nuclear systems.
+
+[p9:b0011] (7) Space Debris
+
+[p9:b0012] (a) The United States will seek to minimize the creation of space debris. NASA, the intelligence community,
+
+[p9:b0013] and DoD, in cooperation with the private sector, will develop design guidelines for future Government pro-
+curements of spacecraft, launch vehicles, and services. The design and operation of space tests, experiments, and systems will minimize or reduce accumulation of space debris consistent with mission requirements and cost-effectiveness.
+
+[p9:b0014] (b) It is in the interest of the U.S. Government to ensure that space debris minimization practices are applied
+
+[p9:b0015] by other spacefaring nations and international organizations. The U.S. Government will take a leadership role in international forums to adopt policies and practices aimed at debris minimization and will cooperate internationally in the exchange of information on debris research and the identification of debris mitigation options.
+
+[p9:b0016] (8) Government Pricing
+
+[p9:b0017] The price charged for the use of U.S. Government facilities, equipment, and services will be based on the fol-
+lowing principles:
+
+[p9:b0018] (a) Prices charged to U.S. private sector and State and local government space activities for the use of U.S.
+
+[p9:b0019] Government facilities, equipment, and services will be based on costs consistent with Federal guidelines, applicable statutes, and the commercial guidelines contained within the policy. The U.S. Government will not seek to recover design and development costs or investments associated with any existing facilities or new facilities required to meet U.S. Government needs and to which the U.S. Government retains title.
+
+[SOURCE PAGE 10 | review | native]
+[p10:b0001] (b)
+
+[p10:b0002] Consistent with mission requirements, NASA and DoD will seek to use consistent pricing practices for facil-
+ities, equipment, and services.
+
+[p10:b0003] (c) Tooling, equipment, and residual hardware on hand at the completion of U.S. Government programs will
+
+[p10:b0004] be priced and disposed of on a basis that is in the best overall interest of the United States while not pre-
+cluding or deterring the continuing development of the U.S. commercial space sector.

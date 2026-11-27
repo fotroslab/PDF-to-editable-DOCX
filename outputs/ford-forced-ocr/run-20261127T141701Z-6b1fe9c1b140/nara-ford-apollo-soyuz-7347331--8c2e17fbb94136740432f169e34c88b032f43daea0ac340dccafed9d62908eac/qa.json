@@ -1,0 +1,738 @@
+{
+  "schema_version": "1.0",
+  "file_id": "nara-ford-apollo-soyuz-7347331--8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac",
+  "source_name": "nara-ford-apollo-soyuz-7347331.pdf",
+  "source_path_at_run": "data/sources/nara-ford-apollo-soyuz-7347331.pdf",
+  "sha256": "8c2e17fbb94136740432f169e34c88b032f43daea0ac340dccafed9d62908eac",
+  "source_bytes": 344394,
+  "status": "review",
+  "error": null,
+  "page_count": 1,
+  "selected_pages": [
+    1
+  ],
+  "selection_is_partial": false,
+  "unselected_pages": [],
+  "coordinate_system": "PDF page points; origin top-left, x right, y down; approximate OCR boxes",
+  "general_warnings": [
+    "Every output requires human review against the source, including pages without a specific warning.",
+    "Detection is incomplete: undetected tables, equations, images, forms, annotations, text, or reading order may be flattened, omitted, or incorrect."
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "native_raw_text": "\"\nTHE WHITE HOUSE\n• WASHINGTON\nSeptember 17, 1975\nDear Mr. General Secretary:\nI have asked General Stafford, Colonel Slayton and Mr.\nBrand to convey my personal greetings to you on this\nauspicious occasion.\nThe members of the Apollo-Soyuz crew have travelled\ntogether above our planet for thousands of miles. Their\npresent exchange of visits is a fitting way to celebrate\nthe successful conclusion of our remarkable joint enter\nprise in space. These courageous men shook hands and\nworked together as they or.bited our earth. Now, travel\nling together in the Soviet Union and soon in the United\nStates, they demonstrate in very human terms the fruits\n•\nof our cooperation.\nI a1n confident you will agree that we should not rest\ncontent with these important achievements, but should\ncontinue working together to widen man's horizons and\nknowledge in space and to ensure peace and better under\nstanding among nations on earth.\nOnce again, my greetings and sincere best wishes for\nthe continued development of mutually beneficial coopera\ntion and good relations between our two countries.\nSincerely,\nHis Excellency\nLeonid I. Brezhnev\nGeneral Secretary of the Communist\nParty of the Soviet Union\nThe Kremlin\n• Moscow",
+      "native_quality": {
+        "usable": true,
+        "alphanumeric_characters": 991,
+        "geometric_words": 196,
+        "printable_ratio": 1.0,
+        "isolated_single_letter_ratio": 0.0103,
+        "decision": "usable native layer"
+      },
+      "image_count": 3,
+      "image_bboxes": [
+        {
+          "bbox": [
+            -3.84,
+            -2.97,
+            615.84,
+            794.49
+          ]
+        },
+        {
+          "bbox": [
+            -3.84,
+            -2.97,
+            615.84,
+            794.49
+          ]
+        },
+        {
+          "bbox": [
+            447.77,
+            644.36,
+            518.38,
+            700.0
+          ]
+        }
+      ],
+      "vector_counts": {
+        "lines": 0,
+        "rectangles": 0,
+        "curves": 0
+      },
+      "annotation_count": 0,
+      "rotation_degrees": 0,
+      "warnings": [
+        "ocr_forced_native_layer_bypassed",
+        "ocr_text_unverified",
+        "visual_content_not_reproduced",
+        "ocr_reading_order_and_tables_unverified",
+        "line_end_hyphens_not_resolved"
+      ],
+      "native_error": null,
+      "ocr": {
+        "engine": "tesseract",
+        "language": "eng",
+        "mode": "force",
+        "psm": 3,
+        "dpi": 300,
+        "mean_word_confidence": 92.78,
+        "word_count": 200,
+        "rendered_pixels": [
+          2370,
+          3143
+        ],
+        "candidates": [
+          {
+            "psm": 3,
+            "word_count": 200,
+            "mean_confidence": 92.78,
+            "selection_score": 180.06,
+            "selected": true
+          }
+        ],
+        "selection_method": "confidence-weighted count of alphanumeric tokens; heuristic, not accuracy",
+        "tsv_file": "ocr/page-0001.tsv"
+      },
+      "ocr_alternates": [],
+      "status": "review",
+      "route": "ocr",
+      "raw_text": "—~\n5\n| AIEVYOOISF\nTHE WHITE HOUSE\nWASHINGTON\nSeptember 17, 1975\nDear Mr. General Secretary:\nI have asked General Stafford, Colonel Slayton and Mr.\nBrand to convey my personal greetings to you on this\nauspicious occasion,\nThe members of the Apollo-Soyuz crew have travelled\ntogether above our planet for thousands of miles, Their\npresent exchange of visits is a fitting way to celebrate\nthe successful conclusion of our remarkable joint enter-\nprise in space. These courageous men shook hands and\nworked together as they orbited our earth. Now, travel-\nling together in the Soviet Union and soon in the United\nStates, they demonstrate in very human terms the fruits\n_ of our cooperation.\nI asm confident you will agree that we should not rest’\ncontent with these important achievements, but should\ncontinue working together to widen man's horizons and\nknowledge in space and to ensure peace and better under-\nstanding among nations on earth,\nOnce again, my greetings and sincere best wishes for\nthe continued development of mutually beneficial coopera-\ntion and good relations between our two countries.\nSincerely,\nhod & eh\nHis Excellency\nLeonid I. Brezhnev\nGeneral Secretary of the Communist\nParty of the Soviet Union\nThe Kremlin\nMoscow",
+      "width_pt": 568.64,
+      "height_pt": 754.17,
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "bbox": [
+            47.51,
+            699.22,
+            52.55,
+            709.54
+          ],
+          "raw_text": "—~",
+          "clean_text": "—~",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 0.0,
+          "lines": [
+            {
+              "text": "—~",
+              "bbox": [
+                47.51,
+                699.22,
+                52.55,
+                709.54
+              ]
+            }
+          ],
+          "id": "b0001"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            452.27,
+            36.71,
+            457.31,
+            45.83
+          ],
+          "raw_text": "5",
+          "clean_text": "5",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 40.48,
+          "lines": [
+            {
+              "text": "5",
+              "bbox": [
+                452.27,
+                36.71,
+                457.31,
+                45.83
+              ]
+            }
+          ],
+          "id": "b0002"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            397.33,
+            39.59,
+            528.33,
+            70.31
+          ],
+          "raw_text": "| AIEVYOOISF",
+          "clean_text": "| AIEVYOOISF",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 33.68,
+          "lines": [
+            {
+              "text": "| AIEVYOOISF",
+              "bbox": [
+                397.33,
+                39.59,
+                528.33,
+                70.31
+              ]
+            }
+          ],
+          "id": "b0003"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            267.05,
+            86.62,
+            382.45,
+            94.54
+          ],
+          "raw_text": "THE WHITE HOUSE",
+          "clean_text": "THE WHITE HOUSE",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.1,
+          "lines": [
+            {
+              "text": "THE WHITE HOUSE",
+              "bbox": [
+                267.05,
+                86.62,
+                382.45,
+                94.54
+              ]
+            }
+          ],
+          "id": "b0004"
+        },
+        {
+          "kind": "heading",
+          "bbox": [
+            293.92,
+            106.06,
+            357.5,
+            112.06
+          ],
+          "raw_text": "WASHINGTON",
+          "clean_text": "WASHINGTON",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.8,
+          "lines": [
+            {
+              "text": "WASHINGTON",
+              "bbox": [
+                293.92,
+                106.06,
+                357.5,
+                112.06
+              ]
+            }
+          ],
+          "id": "b0005"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            376.7,
+            123.58,
+            498.1,
+            134.37
+          ],
+          "raw_text": "September 17, 1975",
+          "clean_text": "September 17, 1975",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.32,
+          "lines": [
+            {
+              "text": "September 17, 1975",
+              "bbox": [
+                376.7,
+                123.58,
+                498.1,
+                134.37
+              ]
+            }
+          ],
+          "id": "b0006"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            158.36,
+            141.57,
+            337.11,
+            158.37
+          ],
+          "raw_text": "Dear Mr. General Secretary:",
+          "clean_text": "Dear Mr. General Secretary:",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 95.86,
+          "lines": [
+            {
+              "text": "Dear Mr. General Secretary:",
+              "bbox": [
+                158.36,
+                141.57,
+                337.11,
+                158.37
+              ]
+            }
+          ],
+          "id": "b0007"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.08,
+            173.97,
+            494.74,
+            213.56
+          ],
+          "raw_text": "I have asked General Stafford, Colonel Slayton and Mr.\nBrand to convey my personal greetings to you on this\nauspicious occasion,",
+          "clean_text": "I have asked General Stafford, Colonel Slayton and Mr. Brand to convey my personal greetings to you on this auspicious occasion,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 95.62,
+          "lines": [
+            {
+              "text": "I have asked General Stafford, Colonel Slayton and Mr.",
+              "bbox": [
+                159.08,
+                173.97,
+                494.74,
+                184.52
+              ]
+            },
+            {
+              "text": "Brand to convey my personal greetings to you on this",
+              "bbox": [
+                159.32,
+                187.64,
+                482.75,
+                199.16
+              ]
+            },
+            {
+              "text": "auspicious occasion,",
+              "bbox": [
+                159.32,
+                202.76,
+                283.12,
+                213.56
+              ]
+            }
+          ],
+          "id": "b0008"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.08,
+            230.12,
+            507.22,
+            340.49
+          ],
+          "raw_text": "The members of the Apollo-Soyuz crew have travelled\ntogether above our planet for thousands of miles, Their\npresent exchange of visits is a fitting way to celebrate\nthe successful conclusion of our remarkable joint enter-\nprise in space. These courageous men shook hands and\nworked together as they orbited our earth. Now, travel-\nling together in the Soviet Union and soon in the United\nStates, they demonstrate in very human terms the fruits",
+          "clean_text": "The members of the Apollo-Soyuz crew have travelled together above our planet for thousands of miles, Their present exchange of visits is a fitting way to celebrate the successful conclusion of our remarkable joint enter-\nprise in space. These courageous men shook hands and worked together as they orbited our earth. Now, travel-\nling together in the Soviet Union and soon in the United States, they demonstrate in very human terms the fruits",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 95.6,
+          "lines": [
+            {
+              "text": "The members of the Apollo-Soyuz crew have travelled",
+              "bbox": [
+                160.04,
+                230.12,
+                490.42,
+                241.63
+              ]
+            },
+            {
+              "text": "together above our planet for thousands of miles, Their",
+              "bbox": [
+                159.08,
+                244.27,
+                503.62,
+                256.75
+              ]
+            },
+            {
+              "text": "present exchange of visits is a fitting way to celebrate",
+              "bbox": [
+                159.56,
+                258.67,
+                489.46,
+                270.43
+              ]
+            },
+            {
+              "text": "the successful conclusion of our remarkable joint enter-",
+              "bbox": [
+                159.32,
+                272.83,
+                502.66,
+                283.62
+              ]
+            },
+            {
+              "text": "prise in space. These courageous men shook hands and",
+              "bbox": [
+                159.8,
+                286.5,
+                501.7,
+                298.5
+              ]
+            },
+            {
+              "text": "worked together as they orbited our earth. Now, travel-",
+              "bbox": [
+                159.56,
+                300.42,
+                507.22,
+                312.42
+              ]
+            },
+            {
+              "text": "ling together in the Soviet Union and soon in the United",
+              "bbox": [
+                159.8,
+                314.58,
+                492.82,
+                326.58
+              ]
+            },
+            {
+              "text": "States, they demonstrate in very human terms the fruits",
+              "bbox": [
+                159.8,
+                328.74,
+                503.38,
+                340.49
+              ]
+            }
+          ],
+          "id": "b0009"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            153.08,
+            343.85,
+            274.48,
+            356.33
+          ],
+          "raw_text": "_ of our cooperation.",
+          "clean_text": "_ of our cooperation.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 90.5,
+          "lines": [
+            {
+              "text": "_ of our cooperation.",
+              "bbox": [
+                153.08,
+                343.85,
+                274.48,
+                356.33
+              ]
+            }
+          ],
+          "id": "b0010"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.32,
+            370.97,
+            509.86,
+            439.35
+          ],
+          "raw_text": "I asm confident you will agree that we should not rest’\ncontent with these important achievements, but should\ncontinue working together to widen man's horizons and\nknowledge in space and to ensure peace and better under-\nstanding among nations on earth,",
+          "clean_text": "I asm confident you will agree that we should not rest’ content with these important achievements, but should continue working together to widen man's horizons and knowledge in space and to ensure peace and better under-\nstanding among nations on earth,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 94.4,
+          "lines": [
+            {
+              "text": "I asm confident you will agree that we should not rest’",
+              "bbox": [
+                159.32,
+                370.97,
+                482.75,
+                382.49
+              ]
+            },
+            {
+              "text": "content with these important achievements, but should",
+              "bbox": [
+                160.04,
+                384.89,
+                490.66,
+                396.4
+              ]
+            },
+            {
+              "text": "continue working together to widen man's horizons and",
+              "bbox": [
+                160.04,
+                399.04,
+                493.06,
+                410.56
+              ]
+            },
+            {
+              "text": "knowledge in space and to ensure peace and better under-",
+              "bbox": [
+                159.56,
+                413.2,
+                509.86,
+                424.96
+              ]
+            },
+            {
+              "text": "standing among nations on earth,",
+              "bbox": [
+                160.52,
+                427.84,
+                358.22,
+                439.35
+              ]
+            }
+          ],
+          "id": "b0011"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            158.84,
+            455.43,
+            512.5,
+            495.98
+          ],
+          "raw_text": "Once again, my greetings and sincere best wishes for\nthe continued development of mutually beneficial coopera-\ntion and good relations between our two countries.",
+          "clean_text": "Once again, my greetings and sincere best wishes for the continued development of mutually beneficial coopera-\ntion and good relations between our two countries.",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 94.55,
+          "lines": [
+            {
+              "text": "Once again, my greetings and sincere best wishes for",
+              "bbox": [
+                159.56,
+                455.43,
+                488.02,
+                467.19
+              ]
+            },
+            {
+              "text": "the continued development of mutually beneficial coopera-",
+              "bbox": [
+                158.84,
+                470.07,
+                512.5,
+                481.35
+              ]
+            },
+            {
+              "text": "tion and good relations between our two countries.",
+              "bbox": [
+                159.56,
+                484.23,
+                465.23,
+                495.98
+              ]
+            }
+          ],
+          "id": "b0012"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.8,
+            513.02,
+            220.26,
+            523.82
+          ],
+          "raw_text": "Sincerely,",
+          "clean_text": "Sincerely,",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.78,
+          "lines": [
+            {
+              "text": "Sincerely,",
+              "bbox": [
+                159.8,
+                513.02,
+                220.26,
+                523.82
+              ]
+            }
+          ],
+          "id": "b0013"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            191.47,
+            530.06,
+            377.42,
+            599.16
+          ],
+          "raw_text": "hod & eh",
+          "clean_text": "hod & eh",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 32.68,
+          "lines": [
+            {
+              "text": "hod & eh",
+              "bbox": [
+                191.47,
+                530.06,
+                377.42,
+                599.16
+              ]
+            }
+          ],
+          "id": "b0014"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.56,
+            606.36,
+            249.77,
+            617.4
+          ],
+          "raw_text": "His Excellency",
+          "clean_text": "His Excellency",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.69,
+          "lines": [
+            {
+              "text": "His Excellency",
+              "bbox": [
+                159.56,
+                606.36,
+                249.77,
+                617.4
+              ]
+            }
+          ],
+          "id": "b0015"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            160.28,
+            620.28,
+            276.88,
+            630.84
+          ],
+          "raw_text": "Leonid I. Brezhnev",
+          "clean_text": "Leonid I. Brezhnev",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 87.11,
+          "lines": [
+            {
+              "text": "Leonid I. Brezhnev",
+              "bbox": [
+                160.28,
+                620.28,
+                276.88,
+                630.84
+              ]
+            }
+          ],
+          "id": "b0016"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.8,
+            634.44,
+            381.25,
+            659.63
+          ],
+          "raw_text": "General Secretary of the Communist\nParty of the Soviet Union",
+          "clean_text": "General Secretary of the Communist Party of the Soviet Union",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.3,
+          "lines": [
+            {
+              "text": "General Secretary of the Communist",
+              "bbox": [
+                159.8,
+                634.44,
+                381.25,
+                645.47
+              ]
+            },
+            {
+              "text": "Party of the Soviet Union",
+              "bbox": [
+                172.99,
+                648.59,
+                324.87,
+                659.63
+              ]
+            }
+          ],
+          "id": "b0017"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.8,
+            662.99,
+            236.33,
+            671.63
+          ],
+          "raw_text": "The Kremlin",
+          "clean_text": "The Kremlin",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.31,
+          "lines": [
+            {
+              "text": "The Kremlin",
+              "bbox": [
+                159.8,
+                662.99,
+                236.33,
+                671.63
+              ]
+            }
+          ],
+          "id": "b0018"
+        },
+        {
+          "kind": "paragraph",
+          "bbox": [
+            159.08,
+            677.63,
+            207.3,
+            686.27
+          ],
+          "raw_text": "Moscow",
+          "clean_text": "Moscow",
+          "source": "tesseract_ocr",
+          "mean_word_confidence": 96.25,
+          "lines": [
+            {
+              "text": "Moscow",
+              "bbox": [
+                159.08,
+                677.63,
+                207.3,
+                686.27
+              ]
+            }
+          ],
+          "id": "b0019"
+        }
+      ],
+      "layout": {
+        "columns": null,
+        "column_boundary_x": null,
+        "table_candidates": 0,
+        "line_end_hyphens": true,
+        "ordering": "Tesseract TSV block/paragraph/line order"
+      },
+      "error_code": null,
+      "error": null
+    }
+  ],
+  "worker_diagnostics": []
+}

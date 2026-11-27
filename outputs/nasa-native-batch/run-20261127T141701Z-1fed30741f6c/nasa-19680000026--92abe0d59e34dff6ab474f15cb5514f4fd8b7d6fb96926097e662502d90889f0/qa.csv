@@ -1,0 +1,2 @@
+file_id,page,status,route,native_alnum,ocr_mean_confidence,blocks,tables,warnings,error_code,error
+nasa-19680000026--92abe0d59e34dff6ab474f15cb5514f4fd8b7d6fb96926097e662502d90889f0,1,review,native,1513,,23,0,visual_content_not_reproduced | image_text_not_separately_ocrd | native_layer_may_be_preexisting_ocr | multi_column_order_is_heuristic | line_end_hyphens_not_resolved | possible_notes_are_not_native_footnotes,,

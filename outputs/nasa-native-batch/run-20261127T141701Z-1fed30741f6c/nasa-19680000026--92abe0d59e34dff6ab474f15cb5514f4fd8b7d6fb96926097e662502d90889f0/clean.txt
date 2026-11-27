@@ -1,0 +1,47 @@
+[SOURCE PAGE 1 | review | native]
+[p1:b0001] February 1968
+
+[p1:b0002] -
+
+[p1:b0003] S
+
+[p1:b0004] Brief 68-10026
+
+[p1:b0005] NASA TECH BRIEF
+
+[p1:b0006] NASA Tech Briefs are issued to summarize specific innovations derived from the U.S. space program, to encourage their commercial application. Copies are available to the public at 15 cents each from the Clearinghouse for Federal Scientific and Technical Information, Springfield, Virginia 22151.
+
+[p1:b0007] Predicting Fatigue Life of Metal Bellows
+
+[p1:b0008] Structural fatigue due to cyclic stressing is the most common mode of failure for metal bellows expansion joints used in ducting. Fatigue failures usually take the form of circumferential cracks in the roots or crowns of the convolutions. A method was required for predicting the fatigue life of bellows from design parameters. The classical method of presenting fatigue data in plots of alternating stress vs number of deflection
+
+[p1:b0009] • cycles (commonly called S—N curves) has been applied
+
+[p1:b0010] to bellows formed of various metals, including cor-
+rosion-resistant steel, nickel alloys, and aluminum alloys. With these data, the expected life of a new bellows design can be determined with reasonable accuracy before the bellows is fabricated and tested.
+
+[p1:b0011] [POSSIBLE NOTE] Note:
+
+[p1:b0012] Technical details may be obtained from:
+
+[p1:b0013] Technology Utilization Officer Marshall Space Flight Center Huntsville, Alabama 35812 Reference: B68-10026
+
+[p1:b0014] Patent status:
+
+[p1:b0015] No patent action is contemplated by NASA.
+
+[p1:b0016] Source: C. M. Daniels of North American Aviation, Inc.
+
+[p1:b0017] under contract to Marshall Space Flight Center
+
+[p1:b0018] (M FS- 14096)
+
+[p1:b0019] This document was prepared under the sponsorship of the National Aeronautics and Space Administration. Neither the United States
+
+[p1:b0020] Government nor any person acting on behalf of the United States
+
+[p1:b0021] Category 05
+
+[p1:b0022] Government assumes any liability resulting from the use of the
+
+[p1:b0023] information contained in this document, or warrants that such use will be free from privately owned rights.
